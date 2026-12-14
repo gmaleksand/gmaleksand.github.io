@@ -84,6 +84,7 @@ body {
 /* Main Content */
 #content-area {
     flex: 1;
+    min-width: 0; /* let wide content scroll inside the article, not stretch the layout */
     display: flex;
     flex-direction: column;
     position: relative;
@@ -100,6 +101,9 @@ body {
 #markdown-output {
     padding: 2rem;
     overflow-y: auto;
+    overflow-x: hidden; /* wide blocks below carry their own horizontal scroll */
+    min-width: 0;
+    overflow-wrap: break-word;
     max-width: 900px;
     margin: 0 auto;
     width: 100%;
@@ -109,8 +113,29 @@ body {
 /* Markdown Styles */
 img {
     max-width: 100%;
+    height: auto;
     filter: var(--img-filter);
     transition: filter 0.3s;
+}
+
+/* Display formulas wider than the screen scroll sideways instead of
+   stretching the whole article */
+#markdown-output .katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    max-width: 100%;
+    padding: 0.25em 0;
+}
+
+/* Tables wider than the screen scroll sideways the same way */
+#markdown-output table {
+    display: block;
+    overflow-x: auto;
+    max-width: 100%;
+}
+
+#markdown-output code {
+    overflow-wrap: anywhere;
 }
 
 blockquote {
@@ -165,6 +190,7 @@ a:hover { text-decoration: underline; }
     }
     #sidebar.open { transform: translateX(0); }
     .mobile-only { display: block; font-size: 1.5rem; background: none; border: none; color: var(--text-color); cursor: pointer; margin-right: 10px; }
+    #markdown-output { padding: 1rem; }
 }
 
 

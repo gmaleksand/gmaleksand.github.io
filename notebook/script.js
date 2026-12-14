@@ -168,7 +168,10 @@ async function loadNote(noteName) {
         const res = await fetch(fullPath);
         if (!res.ok) throw new Error('Note not found');
         const text = await res.text();
-        
+        // Strip a leading YAML frontmatter block (--- ... ---) so it is not
+        // rendered as body text; notes without one are unaffected.
+        const content = text.replace(/^---[ \t]*\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n/, '');
+
         const mathTokenizer = {
           name: 'math',
           level: 'inline',
@@ -189,7 +192,7 @@ async function loadNote(noteName) {
         marked.use({ extensions: [mathTokenizer] });
 
 
-        let html = marked.parse(text);
+        let html = marked.parse(content);
         
         // Process images before sanitization
         html = processImages(html, fullPath);
@@ -261,7 +264,12 @@ function processImages(html, currentFilePath) {
 function processWikiLinks(html) {
     // Regex to match [[Link]] or [[Link|Alias]]
     return html.replace(/\[\[(.*?)(?:\|(.*?))?\]\]/g, (match, link, alias) => {
-        const filePath = findFileByName(link);
+        // Marked escapes characters like ' in link text (&#39;), so decode
+        // HTML entities before looking the target up by file name.
+        const decodedLink = link.replace(/&#39;|&quot;|&lt;|&gt;|&amp;/g, (c) => (
+            { '&#39;': "'", '&quot;': '"', '&lt;': '<', '&gt;': '>', '&amp;': '&' }[c]
+        ));
+        const filePath = findFileByName(decodedLink);
         const displayName = filePath ? filePath.replace('.md', '') : link;
         const href = filePath ? `#${displayName}` : '#';
         const text = alias || link;

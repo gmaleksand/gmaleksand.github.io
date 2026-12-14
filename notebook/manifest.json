@@ -1,6 +1,39 @@
 [
   "index.md",
   {
+    "quantum-mechanics-vault": [
+      "00 Home.md",
+      "01 Complex numbers refresher.md",
+      "02 Vectors and matrices refresher.md",
+      "03 Functions, derivatives and integrals refresher.md",
+      "04 Why classical mechanics fails.md",
+      "05 State, wavefunction and probability.md",
+      "06 Operators, measurement and expectation.md",
+      "07 Dynamics \u2014 the Schr\u00f6dinger equation.md",
+      "08 Free particle and waves.md",
+      "09 Particle in a box.md",
+      "10 Uncertainty principle.md",
+      "11 Harmonic oscillator.md",
+      "12 Potential step and tunnelling.md",
+      "13 Spin one-half and Pauli matrices.md",
+      "14 Qubit and Bloch sphere.md",
+      "15 Quantum gates.md",
+      "16 Two qubits and entanglement.md",
+      "17 Quantum circuits and Deutsch's algorithm.md",
+      "18 Hydrogen atom and spectra.md",
+      "19 Measurement problem and decoherence.md",
+      "20 Formula sheet.md",
+      "21 Problems.md",
+      "Glossary.md",
+      {
+        "figures": [
+          "README.md"
+        ]
+      },
+      "index.md"
+    ]
+  },
+  {
     "\u0417\u0430\u0434\u0430\u0447\u0438 \u041c\u0430\u043a\u0441\u0438\u043c\u043e\u0432": [
       "index.md",
       "razdel-01.md",
