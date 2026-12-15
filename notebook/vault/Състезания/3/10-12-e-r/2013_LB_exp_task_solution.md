@@ -155,7 +155,7 @@ $\ln(P) = M + 4b\ln(R(T))$, където $M = \ln(\sigma A) + 4\ln(300) - 4b\ln(
 | -6.06 | 3.55 |
 | -7.05 | 3.117 |
 
-![](Resources/2013_LB_exp_task_solution_3.png)
+![](Resources/2013_LB_exp_task_solution_3.webp)
 
 За графиката [1 т.]
 
@@ -227,4 +227,4 @@ $U = (22 \pm 3)\ V$
 
 При липса на размерности на величините, включително в таблици, графики и др. се отнемат по ~0.25 т.
 
-![](Resources/2013_LB_exp_task_solution_4.png)
+![](Resources/2013_LB_exp_task_solution_4.webp)
