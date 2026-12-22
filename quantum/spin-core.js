@@ -83,7 +83,7 @@
       };
     }
   }
-  root.Spin = Spin;
+  root.Spin = Spin; root.wignerD = wignerD;
 
   /* ---------- кюбит: гейтовете като завъртания ---------- */
   const R = Math.SQRT1_2;

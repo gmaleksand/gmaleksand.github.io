@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Построй атома</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container wide">
+        <div class="topline">
+            <a href="./">← Квантови визуализации</a>
+            <label class="toggle-switch">
+                <input type="checkbox" id="theme-toggle" aria-label="Тъмна тема">
+                <img id="nightIcon" src="../light_mode_button.svg" width="20" height="20" alt="">
+                <img id="dayIcon" src="../dark_mode_button.svg" width="20" height="20" alt="">
+            </label>
+        </div>
+        <h1>Построй атома</h1>
+        <p class="lead">Защо електронът има точно тези енергии, откъде идват формите на орбиталите и защо периодичната таблица изглежда така? Във всяка стъпка първо познай, после провери сам.</p>
+        <div class="tabs" id="steps" role="group" aria-label="Стъпки"></div>
+
+        <div class="about guide">
+            <h2 class="sub" id="question"></h2>
+            <div class="tabs" id="options" style="margin-bottom:.4rem"></div>
+            <p id="reply" aria-live="polite"></p>
+            <p id="task"></p>
+        </div>
+
+        <div id="lab-radial">
+            <div class="controls" id="l-box" role="group" aria-label="Орбитален момент"><span>Орбитален момент:</span> <button data-l="0">l = 0 (s)</button> <button data-l="1">l = 1 (p)</button> <button data-l="2">l = 2 (d)</button></div>
+            <div class="hunt"><button id="down" aria-label="Малко по-ниска енергия">−</button><div id="energy"></div><button id="up" aria-label="Малко по-висока енергия">+</button></div>
+            <p class="message" id="message" aria-live="polite"></p>
+            <div class="two wide-left">
+                <div>
+                    <canvas id="radial" class="radial" role="img" aria-label="Потенциал с избраната енергия и решението на уравнението под него"></canvas>
+                    <div class="legend">
+                        <span><i style="border-color:var(--primary-text-color)"></i>потенциал</span>
+                        <span><i style="border-color:var(--forbidden)"></i>избрана енергия E</span>
+                        <span><i style="border-color:var(--accent-color)"></i>вълната u(r) = r·R(r)</span>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="sub">Намерени нива</h2>
+                    <canvas id="ladder" class="ladder" role="img" aria-label="Диаграма на намерените енергийни нива"></canvas>
+                    <table class="found"><thead><tr><th>ниво</th><th>възли</th><th>E, eV</th><th id="extra">E·n²</th></tr></thead><tbody id="found"></tbody></table>
+                </div>
+            </div>
+        </div>
+
+        <div id="lab-angular" hidden>
+            <div class="two">
+                <div>
+                    <h2 class="sub">А. Вълна по екватора</h2>
+                    <div class="hunt"><div id="m-slider"></div></div>
+                    <p class="message" id="ring-message" aria-live="polite"></p>
+                    <canvas id="ring" class="ring" role="img" aria-label="Вълна, навита по окръжност"></canvas>
+                    <div class="controls" style="margin:.5rem 0 1.25rem"><span>Вълната:</span> <button data-mix="plus">обикаля</button> <button data-mix="minus">обикаля обратно</button> <button data-mix="both">двете заедно</button></div>
+                    <h2 class="sub">Б. Вълна от полюс до полюс</h2>
+                    <div class="hunt"><div id="nu-slider"></div></div>
+                    <p class="message" id="meridian-message" aria-live="polite"></p>
+                    <canvas id="meridian" class="meridian" role="img" aria-label="Вълната по меридиан от северния до южния полюс"></canvas>
+                </div>
+                <div>
+                    <h2 class="sub">В. Двете заедно: вълна върху сфера</h2>
+                    <canvas id="shape" class="sphere" role="img" aria-label="Произведението на двете вълни върху сфера"></canvas>
+                    <div class="controls" id="morph" style="margin:.6rem 0 .2rem"></div>
+                    <p class="fine" style="margin:0 0 .9rem">Цветът е фазата, а наситеността е силата на вълната. В дясното положение на плъзгача всяка точка е отдалечена толкова, колкото е силна вълната в тази посока. Нищо друго не се е променило.</p>
+                    <h2 class="sub">Намерени вълни</h2>
+                    <div id="catalog" class="catalog"></div>
+                </div>
+            </div>
+        </div>
+
+        <div id="lab-orbital" hidden>
+            <div class="controls" id="o-level" role="group" aria-label="Ниво"></div>
+            <div class="controls" id="o-m" role="group" aria-label="Вълни по екватора"></div>
+            <p class="message" id="o-message" aria-live="polite"></p>
+            <div class="two">
+                <div>
+                    <h2 class="sub">Вълна по разстоянието (стъпки 1 и 2)</h2>
+                    <canvas id="o-radial" class="near" role="img" aria-label="Радиалната част на вълната"></canvas>
+                    <h2 class="sub" style="margin-top:1rem">× вълна върху сферата (стъпка 3)</h2>
+                    <canvas id="o-angular" class="cloud" role="img" aria-label="Ъгловата част на вълната върху сфера"></canvas>
+                </div>
+                <div>
+                    <h2 class="sub">= орбитала</h2>
+                    <canvas id="o-cloud" class="orbital" role="img" aria-label="Триизмерен облак от точки, гъст там, където е вероятно да намерим електрона"></canvas>
+                    <div class="controls" style="margin-top:.6rem"><button data-cut="0">цял облак</button> <button data-cut="1">разрез през ядрото</button></div>
+                    <p class="fine" style="margin:.3rem 0 0">Всяка точка е едно възможно място, на което бихме намерили електрона. Цветът е фазата на вълната. Завърти облака с влачене.</p>
+                </div>
+            </div>
+        </div>
+
+        <div id="lab-table" hidden>
+            <div class="ptable" id="ptable" role="group" aria-label="Елементи от водород до криптон"></div>
+            <h2 class="sub" id="levels-title"></h2>
+            <p id="full" class="fine" style="margin:0 0 .6rem"></p>
+            <div class="controls" role="group" aria-label="Коя вълна да се покаже"><span>Покажи ямата за:</span> <button data-well="0">s (l = 0)</button> <button data-well="1">p (l = 1)</button> <button data-well="2">d (l = 2)</button></div>
+            <canvas id="well" class="well" role="img" aria-label="Ефективен потенциал с нивата и вълните, а вдясно нивата за s, p и d"></canvas>
+            <div class="legend">
+                <span><i style="border-color:var(--primary-text-color)"></i>потенциал, който усеща последният електрон</span>
+                <span><i style="border-top-style:dashed;border-color:var(--primary-text-color)"></i>същото при водорода</span>
+                <span><i class="box" style="background:var(--accent-color);opacity:.3"></i>допълнително привличане</span>
+            </div>
+            <p class="fine" style="margin:.4rem 0 0">Ярко е първото ниво със свободно място, бледи са съседните: запълнените под него и следващото празно над него. Горният индекс показва колко електрона вече има в нивото.</p>
+            <p id="well-note" style="margin:.7rem 0;max-width:85ch" aria-live="polite"></p>
+            <h2 class="sub">Сложи електрона в най-ниското свободно ниво</h2>
+            <div id="levels" class="outcomes atom-levels"></div>
+            <p class="message" id="tmessage" aria-live="polite"></p>
+        </div>
+
+        <div class="about" id="explain-box">
+            <button id="reveal">Покажи обяснението</button>
+            <div id="explain" hidden></div>
+        </div>
+        <p class="fine" id="fine"></p>
+    </div>
+    <script src="../darkmode.js"></script>
+    <script src="common.js"></script>
+    <script src="atom-core.js"></script>
+    <script src="sphere.js"></script>
+    <script src="atom.js"></script>
+</body>
+</html>

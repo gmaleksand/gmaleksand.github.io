@@ -38,8 +38,10 @@
     }
     begin(labels) {
       const { g, W, H } = fit(this.c); this.g = g; this.t = theme(); this.cx = W / 2; this.cy = H / 2; this.R = Math.min(W, H) / 2 - 34; this.frame();
-      g.strokeStyle = this.t.line; g.lineWidth = 1.5; g.beginPath(); g.arc(this.cx, this.cy, this.R, 0, 7); g.stroke();
-      this.ring([0, 0, 1], 0, this.t.soft, 1, 0.45);
+      if (!this.opt.bare) {
+        g.strokeStyle = this.t.line; g.lineWidth = 1.5; g.beginPath(); g.arc(this.cx, this.cy, this.R, 0, 7); g.stroke();
+        this.ring([0, 0, 1], 0, this.t.soft, 1, 0.45);
+      }
       for (const [v, s] of labels) {
         this.seg([0, 0, 0], v, this.t.soft, 1, 0.5);
         const p = this.P([v[0] * 1.13, v[1] * 1.13, v[2] * 1.13]);
