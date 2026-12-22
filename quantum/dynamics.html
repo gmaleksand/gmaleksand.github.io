@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Еволюция и измерване</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container wide">
+        <div class="topline">
+            <a href="./">← Квантови визуализации</a>
+            <label class="toggle-switch">
+                <input type="checkbox" id="theme-toggle" aria-label="Тъмна тема">
+                <img id="nightIcon" src="../light_mode_button.svg" width="20" height="20" alt="">
+                <img id="dayIcon" src="../dark_mode_button.svg" width="20" height="20" alt="">
+            </label>
+        </div>
+        <h1>Еволюция и измерване</h1>
+        <p class="lead">Пусни вълновата функция да се движи. Щракни върху положение, импулс или енергия, за да колапсира към този резултат, или остави природата да избере.</p>
+
+        <div class="tabs" id="experiments" role="group" aria-label="Готови опити"></div>
+
+        <div class="controls">
+            <label>Потенциал <select id="potential"></select></label>
+            <span class="controls" id="pot-params" style="margin:0"></span>
+            <button id="smooth" hidden>Изглади U</button>
+        </div>
+        <div class="controls">
+            <label>Начално състояние <select id="state"></select></label>
+            <span class="controls" id="state-params" style="margin:0"></span>
+        </div>
+        <div class="controls">
+            <button id="play" class="primary">Пауза</button>
+            <button id="restart">Отначало</button>
+            <label>Скорост <input type="range" id="speed" min="-1" max="1.5" step="0.05" value="0"><output id="speed-out"></output></label>
+            <span>t = <b id="time" style="font-variant-numeric:tabular-nums"></b></span>
+        </div>
+        <p class="message" id="message" aria-live="polite"></p>
+
+        <div class="panels">
+            <div>
+                <div class="panel-head">
+                    <h2>Положение</h2>
+                    <div class="controls">
+                        <select id="view" aria-label="Какво да се чертае">
+                            <option value="prob">|ψ|²</option>
+                            <option value="phase">|ψ|² с фаза</option>
+                            <option value="reim">Re ψ и Im ψ</option>
+                        </select>
+                        <button id="draw" aria-pressed="false">✎ Рисувай U</button>
+                        <label>Точност <input type="range" id="sx" min="0.15" max="1.5" step="0.05" value="0.25"><output id="sx-out"></output></label>
+                        <button id="mx">Измери x</button>
+                    </div>
+                </div>
+                <div class="plot"><canvas id="px" role="img" aria-label="Плътност на вероятността по положение върху графиката на потенциала"></canvas><div class="tip" hidden></div></div>
+                <div class="legend" id="legend"></div>
+            </div>
+            <div>
+                <div class="panel-head">
+                    <h2>Енергия</h2>
+                    <div class="controls"><button id="me">Измери E</button></div>
+                </div>
+                <div class="plot"><canvas id="pe" role="img" aria-label="Вероятност за всяко енергийно ниво"></canvas><div class="tip" hidden></div></div>
+                <div class="legend"><span id="above"></span></div>
+            </div>
+            <div>
+                <div class="panel-head">
+                    <h2>Импулс</h2>
+                    <div class="controls">
+                        <label>Точност <input type="range" id="sp" min="0.15" max="1.5" step="0.05" value="0.3"><output id="sp-out"></output></label>
+                        <button id="mp">Измери p</button>
+                    </div>
+                </div>
+                <div class="plot"><canvas id="pp" role="img" aria-label="Плътност на вероятността по импулс"></canvas><div class="tip" hidden></div></div>
+            </div>
+            <div class="side">
+                <section>
+                    <h2>Средни стойности</h2>
+                    <dl id="stats"></dl>
+                </section>
+                <ul class="log" id="log" aria-label="Последни измервания"></ul>
+            </div>
+        </div>
+
+        <div class="about"><p id="about"></p></div>
+
+        <p class="fine">Единици: ħ = m = 1. В двата края на графиката винаги има безкрайни стени, затова всички нива са дискретни и вълните се отразяват от краищата.
+            Състояние с напълно точни x или p не може да се нормира, затова измерването има крайна точност: резултатът е Гаусово петно с ширина, която избираш.
+            По-точното измерване на x дава по-голяма неопределеност на p. Ако избереш резултат с почти нулева вероятност, състоянието се подготвя направо там.
+            Когато променяш потенциала, вълновата функция остава същата и продължава в новия потенциал. „Отначало“ връща началното състояние.
+            Височините на |ψ|² и |φ|² се мащабират автоматично.</p>
+    </div>
+    <script src="../darkmode.js"></script>
+    <script src="common.js"></script>
+    <script src="solver.js"></script>
+    <script src="wavepacket.js"></script>
+    <script src="dynamics-presets.js"></script>
+    <script src="dynamics.js"></script>
+</body>
+</html>

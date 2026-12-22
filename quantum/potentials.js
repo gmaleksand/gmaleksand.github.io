@@ -3,37 +3,24 @@
     const $ = id => document.getElementById(id);
     const canvas = $('plot'), ctx = canvas.getContext('2d'), tip = $('tip');
     const M = { l: 46, r: 14, t: 14, b: 34 };
-    const SUBS = '₀₁₂₃₄₅₆₇₈₉';
-    const sub = n => String(n).split('').map(d => SUBS[d]).join('');
-    const fmt = (v, d = 3) => (Math.abs(v) < 0.5 * 10 ** -d ? 0 : v).toFixed(d).replace('.', ',').replace('-', '−');
+    const { sub, fmt, niceStep, DrawnPotential } = QUtil;
 
     // Състояние
     const values = {};
     for (const p of QPresets) values[p.id] = Object.fromEntries(p.params.map(q => [q.key, q.value]));
-    let preset = QPresets[0], cfg, sol, sel = 0, mode = 'psi', hover = null, last = null;
+    let preset = QPresets[0], cfg, sol, sel = 0, mode = 'psi', hover = null;
 
     // ---------- нарисуван потенциал ----------
-    const ND = 2401;
-    const drawn = { x0: -6, x1: 6, Emax: 10, v: new Float64Array(ND) };
-    const drawX = i => drawn.x0 + (drawn.x1 - drawn.x0) * i / (ND - 1);
-    for (let i = 0; i < ND; i++) { // начална форма: две неравни ями
-        const x = drawX(i);
-        drawn.v[i] = 8 - 7 * Math.exp(-(((x + 2) / 1.2) ** 4)) - 5 * Math.exp(-(((x - 2.2) / 0.9) ** 2));
-    }
-    function drawnU(x) {
-        const t = Math.min(ND - 1, Math.max(0, (x - drawn.x0) / (drawn.x1 - drawn.x0) * (ND - 1)));
-        const i = Math.min(ND - 2, Math.floor(t));
-        return drawn.v[i] + (t - i) * (drawn.v[i + 1] - drawn.v[i]);
-    }
+    const drawn = new DrawnPotential(-6, 6, 10, // начална форма: две неравни ями
+        x => 8 - 7 * Math.exp(-(((x + 2) / 1.2) ** 4)) - 5 * Math.exp(-(((x - 2.2) / 0.9) ** 2)));
     function drawnConfig() {
         const edge = $('walls').checked ? 'wall' : 'flat', pad = 0.03 * (drawn.x1 - drawn.x0);
-        return { U: drawnU, x0: drawn.x0, x1: drawn.x1, left: edge, right: edge, view: [drawn.x0 - pad, drawn.x1 + pad], Emax: drawn.Emax, n: 1600 };
+        return { U: x => drawn.U(x), x0: drawn.x0, x1: drawn.x1, left: edge, right: edge, view: [drawn.x0 - pad, drawn.x1 + pad], Emax: drawn.Emax, n: 1600 };
     }
     function copyToDrawn() {
         const [a, b] = cfg.view;
         const U = x => (x <= cfg.x0 && cfg.left !== 'flat') || (x >= cfg.x1 && cfg.right !== 'flat') ? Infinity : cfg.U(x);
-        drawn.x0 = a; drawn.x1 = b; drawn.Emax = cfg.Emax;
-        for (let i = 0; i < ND; i++) drawn.v[i] = Math.min(cfg.Emax, Math.max(0, U(drawX(i))));
+        drawn.load(a, b, cfg.Emax, U);
         // При плосък край пазим и плитките състояния с дълги опашки
         $('walls').checked = !(cfg.left === 'flat' && cfg.right === 'flat');
     }
@@ -59,11 +46,6 @@
     const Y = e => H - M.b - (e - yLo()) / (cfg.Emax - yLo()) * (H - M.t - M.b);
     const invX = px => cfg.view[0] + (px - M.l) / (W - M.l - M.r) * (cfg.view[1] - cfg.view[0]);
     const invY = py => yLo() + (H - M.b - py) / (H - M.t - M.b) * (cfg.Emax - yLo());
-
-    function niceStep(range, target) {
-        const raw = range / target, p = 10 ** Math.floor(Math.log10(raw)), f = raw / p;
-        return (f < 1.5 ? 1 : f < 3.5 ? 2 : f < 7.5 ? 5 : 10) * p;
-    }
 
     // ---------- чертане ----------
     function draw() {
@@ -237,32 +219,23 @@
 
     // ---------- мишка, пръст, клавиатура ----------
     const pos = e => { const r = canvas.getBoundingClientRect(); return [e.clientX - r.left - canvas.clientLeft, e.clientY - r.top - canvas.clientTop]; };
-    function paint(px, py) {
-        const toI = x => Math.round((x - drawn.x0) / (drawn.x1 - drawn.x0) * (ND - 1));
-        const cur = [toI(invX(px)), Math.min(drawn.Emax, Math.max(0, invY(py)))];
-        const [i0, v0] = last || cur, [i1, v1] = cur, n = Math.max(1, Math.abs(i1 - i0));
-        for (let j = 0; j <= n; j++) {
-            const i = Math.round(i0 + (i1 - i0) * j / n);
-            if (i >= 0 && i < ND) drawn.v[i] = v0 + (v1 - v0) * j / n;
-        }
-        last = cur; schedule();
-    }
+    function paint(px, py) { drawn.paint(invX(px), invY(py)); schedule(); }
     canvas.addEventListener('pointerdown', e => {
         if (e.button) return;
         const [px, py] = pos(e);
-        if (preset.id === 'draw') { canvas.setPointerCapture(e.pointerId); last = null; paint(px, py); return; }
+        if (preset.id === 'draw') { canvas.setPointerCapture(e.pointerId); drawn.endStroke(); paint(px, py); return; }
         let best = -1, d = 40;
         sol.states.forEach((s, k) => { const q = Math.abs(Y(s.E) - py); if (q < d) { d = q; best = k; } });
         if (best >= 0) select(best);
     });
     canvas.addEventListener('pointermove', e => {
         const [px, py] = pos(e);
-        if (last) for (const q of (e.getCoalescedEvents ? e.getCoalescedEvents() : [])) paint(...pos(q));
-        if (last) paint(px, py);
+        if (drawn.last) for (const q of (e.getCoalescedEvents ? e.getCoalescedEvents() : [])) paint(...pos(q));
+        if (drawn.last) paint(px, py);
         hover = px > M.l && px < W - M.r && py > M.t && py < H - M.b ? { px, py } : null;
-        if (!last) draw();
+        if (!drawn.last) draw();
     });
-    const endStroke = () => { last = null; };
+    const endStroke = () => drawn.endStroke();
     canvas.addEventListener('pointerup', endStroke);
     canvas.addEventListener('pointercancel', endStroke);
     canvas.addEventListener('pointerleave', () => { hover = null; draw(); });
@@ -300,10 +273,7 @@
     $('walls').onchange = compute;
     $('clear').onclick = () => { drawn.v.fill($('walls').checked ? 0 : 0.8 * drawn.Emax); compute(); };
     $('smooth').onclick = () => {
-        for (let pass = 0; pass < 250; pass++) {
-            const v = drawn.v.slice();
-            for (let i = 0; i < ND; i++) drawn.v[i] = (v[Math.max(0, i - 1)] + 2 * v[i] + v[Math.min(ND - 1, i + 1)]) / 4;
-        }
+        drawn.smooth();
         compute();
     };
     $('edit').onclick = () => { const all = $('all').checked; copyToDrawn(); choose(QPresets[QPresets.length - 1]); $('all').checked = all; draw(); };
