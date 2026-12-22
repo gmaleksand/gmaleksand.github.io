@@ -13,7 +13,8 @@ button {
     font: inherit; font-size: .95rem; cursor: pointer; padding: .4rem .8rem; border-radius: 6px;
     border: 1px solid var(--line); background: var(--surface-color); color: var(--primary-text-color);
 }
-button:hover { border-color: var(--accent-color); }
+button:disabled { opacity: .45; cursor: default; }
+button:not(:disabled):hover { border-color: var(--accent-color); }
 button[aria-pressed="true"] { background: var(--accent-color); border-color: var(--accent-color); color: var(--background-color); }
 :focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
 
@@ -82,4 +83,24 @@ select { font: inherit; font-size: .95rem; padding: .4rem .6rem; border-radius: 
 @media (max-width: 900px) {
     .panels { grid-template-columns: minmax(0, 1fr); }
     .panels canvas { height: 300px; }
+}
+
+/* ---------- 2D вълни, спин, кюбит ---------- */
+canvas.field { width: 100%; height: auto; aspect-ratio: 520 / 300; max-height: 53vh; cursor: default; }
+canvas.field.drawing { cursor: crosshair; }
+canvas.sphere { height: 460px; cursor: grab; touch-action: pan-y; }
+canvas.amps { height: 170px; cursor: default; }
+.two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1rem 1.75rem; align-items: start; }
+.sub { font-size: 1.05rem; margin: 0 0 .5rem; }
+.outcomes { display: grid; gap: .3rem; }
+.outcomes button { display: grid; grid-template-columns: 3.2rem 1fr 3.6rem; gap: .6rem; align-items: center; text-align: left; padding: .3rem .6rem; font-variant-numeric: tabular-nums; }
+.outcomes .bar { position: relative; height: 14px; background: var(--plot-bg); border-radius: 3px; }
+.outcomes .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 3px; }
+.outcomes .bar b { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--primary-text-color); }
+.outcomes span:last-child { text-align: right; }
+.history span { display: inline-block; margin: 0 .35rem .35rem 0; padding: .1rem .5rem; border: 1px solid var(--line); border-radius: 5px; background: var(--surface-color); font-variant-numeric: tabular-nums; }
+#circuit { min-height: 2.2rem; margin: 0 0 .75rem; }
+@media (max-width: 900px) {
+    .two { grid-template-columns: minmax(0, 1fr); }
+    canvas.sphere { height: 340px; }
 }

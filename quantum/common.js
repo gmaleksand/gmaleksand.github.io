@@ -43,5 +43,29 @@
       }
     }
   }
-  root.QUtil = { sub, fmt, niceStep, DrawnPotential };
+  const el = (tag, props = {}, ...kids) => { const e = Object.assign(document.createElement(tag), props); e.append(...kids); return e; };
+  /* Плъзгач с надпис; e.set(v) го мести без да вика on() */
+  function slider(text, min, max, step, value, on, show = v => fmt(v, 2)) {
+    const input = el('input', { type: 'range', min, max, step }), out = el('output'), box = el('label', {}, text, input, out);
+    const put = () => { out.textContent = show(+input.value); };
+    input.value = value; put();
+    input.oninput = () => { put(); on(+input.value); };
+    box.set = v => { input.value = v; put(); }; box.input = input;
+    return box;
+  }
+  /* Подготвя canvas за текущия размер и плътност на екрана */
+  function fit(canvas) {
+    const d = window.devicePixelRatio || 1, W = canvas.clientWidth, H = canvas.clientHeight, w = Math.round(W * d), h = Math.round(H * d);
+    if (canvas.width !== w || canvas.height !== h) { canvas.width = w; canvas.height = h; }
+    const g = canvas.getContext('2d');
+    g.setTransform(d, 0, 0, d, 0, 0); g.clearRect(0, 0, W, H); g.lineJoin = 'round'; g.font = '13px Roboto, Arial, sans-serif';
+    return { g, W, H };
+  }
+  function theme() {
+    const s = getComputedStyle(document.documentElement), C = n => s.getPropertyValue(n).trim();
+    return { ink: C('--primary-text-color'), soft: C('--secondary-text-color'), line: C('--line'), accent: C('--accent-color'), hot: C('--forbidden'), bg: C('--plot-bg') };
+  }
+  const onTheme = f => new MutationObserver(f).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  const hue = phase => `hsl(${((phase / (2 * Math.PI)) % 1 + 1) % 1 * 360} 75% 55%)`;
+  root.QUtil = { sub, fmt, niceStep, DrawnPotential, el, slider, fit, theme, onTheme, hue };
 })(typeof window !== 'undefined' ? window : globalThis);

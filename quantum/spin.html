@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Спин: измерване по избрана ос</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container wide">
+        <div class="topline">
+            <a href="./">← Квантови визуализации</a>
+            <label class="toggle-switch">
+                <input type="checkbox" id="theme-toggle" aria-label="Тъмна тема">
+                <img id="nightIcon" src="../light_mode_button.svg" width="20" height="20" alt="">
+                <img id="dayIcon" src="../dark_mode_button.svg" width="20" height="20" alt="">
+            </label>
+        </div>
+        <h1>Спин: измерване по избрана ос</h1>
+        <p class="lead">Завърти оста, измери проекцията на спина по нея и виж какво остава от предишното измерване. Работи за всеки спин, не само за ½.</p>
+        <div class="tabs" id="experiments" role="group" aria-label="Готови опити"></div>
+        <div class="controls">
+            <label>Спин s <select id="s"></select></label>
+            <span>Ос на уреда:</span>
+            <span role="group"><button data-axis="x">x</button> <button data-axis="y">y</button> <button data-axis="z">z</button></span>
+            <span id="angles" class="controls" style="margin:0"></span>
+        </div>
+        <div class="controls">
+            <label>Движение <select id="motion"><option value="off">няма</option><option value="z">магнитно поле по z</option><option value="x">магнитно поле по x</option><option value="axis">магнитно поле по оста на уреда</option><option value="twist">усукване, H = χSz²</option></select></label>
+            <span id="speed" class="controls" style="margin:0"></span>
+            <button id="play">Пауза</button>
+        </div>
+        <p class="message" id="message" aria-live="polite"></p>
+        <div class="two">
+            <div>
+                <div class="panel-head"><h2>Състоянието върху сферата</h2></div>
+                <canvas id="sphere" class="sphere" role="img" aria-label="Сфера с оста на уреда, средния спин и разпределението на състоянието"></canvas>
+                <div class="legend">
+                    <span><i style="border-color:var(--forbidden)"></i>ос на уреда (влачи върха)</span>
+                    <span><i style="border-color:var(--primary-text-color)"></i>среден спин ⟨S⟩</span>
+                    <span><i class="box" style="background:var(--accent-color)"></i>вероятност за най-голяма проекция в тази посока</span>
+                </div>
+            </div>
+            <div>
+                <div class="panel-head"><h2>Проекция по оста</h2><div class="controls"><button id="measure" class="primary">Измери</button><button id="many">1000 копия</button></div></div>
+                <div id="outcomes" class="outcomes"></div>
+                <p class="fine" style="margin:.5rem 0">Дължината е вероятността, цветът е фазата на амплитудата. Щракни върху резултат, за да го избереш.</p>
+                <p style="margin:.25rem 0">Поредица: <span id="history" class="history"></span></p>
+                <dl id="stats"></dl>
+            </div>
+        </div>
+        <div class="about"><p id="about"></p></div>
+        <p class="fine">Единици: ħ = 1. Пръстените върху сферата са позволените проекции m по оста на уреда. Влачи празно място, за да завъртиш погледа.
+            „1000 копия“ измерва хиляда еднакво подготвени спина и не променя показаното състояние. Общата фаза на всички амплитуди не се наблюдава, само разликите между цветовете имат значение.</p>
+    </div>
+    <script src="../darkmode.js"></script>
+    <script src="common.js"></script>
+    <script src="spin-core.js"></script>
+    <script src="sphere.js"></script>
+    <script src="spin.js"></script>
+</body>
+</html>

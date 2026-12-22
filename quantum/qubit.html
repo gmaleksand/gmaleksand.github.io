@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кюбит: гейтовете са завъртания</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container wide">
+        <div class="topline">
+            <a href="./">← Квантови визуализации</a>
+            <label class="toggle-switch">
+                <input type="checkbox" id="theme-toggle" aria-label="Тъмна тема">
+                <img id="nightIcon" src="../light_mode_button.svg" width="20" height="20" alt="">
+                <img id="dayIcon" src="../dark_mode_button.svg" width="20" height="20" alt="">
+            </label>
+        </div>
+        <h1>Кюбит: гейтовете са завъртания</h1>
+        <p class="lead">Всяко състояние на един кюбит е точка върху сферата на Блох, а всеки гейт е завъртане около някаква ос. Затова редът има значение и затова HZH прави същото като X.</p>
+        <div class="controls" id="gates" role="group" aria-label="Гейтове"></div>
+        <div class="controls">
+            <span id="angle" class="controls" style="margin:0"></span><span id="rgates"></span>
+            <button id="undo">Назад</button><button id="reset">Отначало</button>
+            <span>Измери по: <button data-m="z">z</button> <button data-m="x">x</button> <button data-m="y">y</button></span>
+        </div>
+        <p class="message" id="message" aria-live="polite"></p>
+        <div class="two">
+            <div>
+                <canvas id="sphere" class="sphere" role="img" aria-label="Сфера на Блох със състоянието, следата му и оста на последния гейт"></canvas>
+                <div class="legend">
+                    <span><i style="border-color:var(--accent-color)"></i>състояние и следа</span>
+                    <span><i style="border-color:var(--forbidden)"></i>ос на гейта</span>
+                    <span id="goal-key"><i style="border-color:#2a9d57"></i>цел на задачата</span>
+                </div>
+            </div>
+            <div>
+                <h2 class="sub">Амплитуди</h2>
+                <canvas id="amps" class="amps" role="img" aria-label="Амплитудите алфа и бета като стрелки в комплексната равнина"></canvas>
+                <p class="fine" style="margin:.4rem 0 1rem">Запълнената площ е вероятността, стрелката и цветът са фазата. Ако и двете стрелки се завъртят еднакво, точката на сферата не мърда: общата фаза не се наблюдава.</p>
+                <h2 class="sub">Схема</h2>
+                <p id="circuit" class="history"></p>
+                <h2 class="sub">Задачи</h2>
+                <div class="tabs" id="puzzles" style="margin-bottom:.5rem"></div>
+                <p id="puzzle" style="margin:0"></p>
+            </div>
+        </div>
+        <div class="about"><p id="about"></p></div>
+    </div>
+    <script src="../darkmode.js"></script>
+    <script src="common.js"></script>
+    <script src="spin-core.js"></script>
+    <script src="sphere.js"></script>
+    <script src="qubit.js"></script>
+</body>
+</html>

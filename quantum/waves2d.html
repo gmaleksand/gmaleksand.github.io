@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Два процепа и ефект на Ахаронов–Бом</title>
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container wide">
+        <div class="topline">
+            <a href="./">← Квантови визуализации</a>
+            <label class="toggle-switch">
+                <input type="checkbox" id="theme-toggle" aria-label="Тъмна тема">
+                <img id="nightIcon" src="../light_mode_button.svg" width="20" height="20" alt="">
+                <img id="dayIcon" src="../dark_mode_button.svg" width="20" height="20" alt="">
+            </label>
+        </div>
+        <h1>Два процепа и ефект на Ахаронов–Бом</h1>
+        <p class="lead">Електронна вълна минава през преграда. Цветът е фазата на ψ, а яркостта е |ψ|. Където се срещат еднакви цветове, вълните се усилват, а където се срещат противоположни, се гасят.</p>
+        <div class="tabs" id="experiments" role="group" aria-label="Готови опити"></div>
+        <div class="controls" id="params"></div>
+        <div class="controls">
+            <button id="play" class="primary">Пауза</button>
+            <button id="restart">Нова вълна</button>
+            <span id="more" class="controls" style="margin:0"></span>
+            <label id="gauge-box">Калибровка <select id="gauge"><option value="smooth">плавна около соленоида</option><option value="string">събрана на една линия</option></select></label>
+            <button id="draw" aria-pressed="false">✎ Рисувай стени</button>
+            <button id="erase" aria-pressed="false" hidden>Гума</button>
+            <button id="clear-walls" hidden>Махни стените</button>
+        </div>
+        <p class="message" id="message" aria-live="polite"></p>
+        <div class="plot"><canvas id="field" class="field" role="img" aria-label="Вълнова функция в равнината, преграда с процепи и екран вдясно"></canvas></div>
+        <div class="legend">
+            <span>фаза на ψ: 0<i class="phase-key"></i>2π</span>
+            <span id="tags"><i style="border-color:#e07b00"></i>минал горе <i style="border-color:#1f8fd6;margin-left:.8rem"></i>минал долу</span>
+            <span><i style="border-color:var(--accent-color)"></i>вероятност на екрана</span>
+            <span><i style="border-color:var(--muted-wave)"></i>предишният опит</span>
+        </div>
+        <div class="controls" style="margin-top:.75rem">
+            <span>Електрони:</span>
+            <button id="e1">1</button><button id="e100">100</button><button id="e2000">2000</button><button id="e0">Изчисти</button>
+            <span id="count"></span>
+        </div>
+        <div class="about"><p id="about"></p></div>
+        <p class="fine">Числено решение на двумерното уравнение на Шрьодингер върху мрежа 400 × 300, дължините са в клетки от мрежата. По краищата вълната се поглъща. Яркостта се нагласява автоматично и отделно от двете страни на преградата, защото преминалата вълна е много по-слаба.
+            Картината на екрана е |ψ|² там, натрупана за цялото преминаване. Всеки електрон пада на случайно място с тази вероятност.
+            При частично разпознаване на пътя двете вълни се смятат отделно, всяка само през своя процеп.</p>
+    </div>
+    <script src="../darkmode.js"></script>
+    <script src="common.js"></script>
+    <script src="wave2d.js"></script>
+    <script src="waves2d.js"></script>
+</body>
+</html>
