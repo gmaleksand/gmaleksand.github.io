@@ -1,57 +1,57 @@
-# Quantum mechanics
+# Квантова механика
 
-[[quantum-mechanics-vault/00 Home|Quantum mechanics — home]]
+[[quantum-mechanics-vault/00 Начало|Квантова механика — начало]]
 
-## A. Mathematics toolkit
+## А. Математически инструментариум
 
-[[quantum-mechanics-vault/01 Complex numbers refresher|01 Complex numbers refresher]]
+[[quantum-mechanics-vault/01 Комплексни числа — опреснител|01 Комплексни числа — опреснител]]
 
-[[quantum-mechanics-vault/02 Vectors and matrices refresher|02 Vectors and matrices refresher]]
+[[quantum-mechanics-vault/02 Вектори и матрици — опреснител|02 Вектори и матрици — опреснител]]
 
-[[quantum-mechanics-vault/03 Functions, derivatives and integrals refresher|03 Functions, derivatives and integrals refresher]]
+[[quantum-mechanics-vault/03 Функции, производни и интеграли — опреснител|03 Функции, производни и интеграли — опреснител]]
 
-## B. The ideas of quantum mechanics
+## Б. Идеите на квантовата механика
 
-[[quantum-mechanics-vault/04 Why classical mechanics fails|04 Why classical mechanics fails]]
+[[quantum-mechanics-vault/04 Защо класическата механика се проваля|04 Защо класическата механика се проваля]]
 
-[[quantum-mechanics-vault/05 State, wavefunction and probability|05 State, wavefunction and probability]]
+[[quantum-mechanics-vault/05 Състояние, вълнова функция и вероятност|05 Състояние, вълнова функция и вероятност]]
 
-[[quantum-mechanics-vault/06 Operators, measurement and expectation|06 Operators, measurement and expectation]]
+[[quantum-mechanics-vault/06 Оператори, измерване и средна стойност|06 Оператори, измерване и средна стойност]]
 
-[[quantum-mechanics-vault/07 Dynamics — the Schrödinger equation|07 Dynamics — the Schrödinger equation]]
+[[quantum-mechanics-vault/07 Динамика — уравнението на Шрьодингер|07 Динамика — уравнението на Шрьодингер]]
 
-## C. Solving the Schrödinger equation in 1D
+## В. Решаване на уравнението на Шрьодингер в 1D
 
-[[quantum-mechanics-vault/08 Free particle and waves|08 Free particle and waves]]
+[[quantum-mechanics-vault/08 Свободна частица и вълни|08 Свободна частица и вълни]]
 
-[[quantum-mechanics-vault/09 Particle in a box|09 Particle in a box]]
+[[quantum-mechanics-vault/09 Частица в кутия|09 Частица в кутия]]
 
-[[quantum-mechanics-vault/10 Uncertainty principle|10 Uncertainty principle]]
+[[quantum-mechanics-vault/10 Принцип на неопределеността|10 Принцип на неопределеността]]
 
-[[quantum-mechanics-vault/11 Harmonic oscillator|11 Harmonic oscillator]]
+[[quantum-mechanics-vault/11 Хармоничен осцилатор|11 Хармоничен осцилатор]]
 
-[[quantum-mechanics-vault/12 Potential step and tunnelling|12 Potential step and tunnelling]]
+[[quantum-mechanics-vault/12 Потенциален праг и тунелиране|12 Потенциален праг и тунелиране]]
 
-## D. Spin and qubits
+## Г. Спин и кюбити
 
-[[quantum-mechanics-vault/13 Spin one-half and Pauli matrices|13 Spin one-half and Pauli matrices]]
+[[quantum-mechanics-vault/13 Спин една втора и матрици на Паули|13 Спин една втора и матрици на Паули]]
 
-[[quantum-mechanics-vault/14 Qubit and Bloch sphere|14 Qubit and Bloch sphere]]
+[[quantum-mechanics-vault/14 Кюбит и сфера на Блох|14 Кюбит и сфера на Блох]]
 
-[[quantum-mechanics-vault/15 Quantum gates|15 Quantum gates]]
+[[quantum-mechanics-vault/15 Квантови гейтове|15 Квантови гейтове]]
 
-[[quantum-mechanics-vault/16 Two qubits and entanglement|16 Two qubits and entanglement]]
+[[quantum-mechanics-vault/16 Два кюбита и квантово сплитане|16 Два кюбита и квантово сплитане]]
 
-[[quantum-mechanics-vault/17 Quantum circuits and Deutsch's algorithm|17 Quantum circuits and Deutsch's algorithm]]
+[[quantum-mechanics-vault/17 Квантови схеми и алгоритъмът на Доич|17 Квантови схеми и алгоритъмът на Доич]]
 
-## E. Putting it together — and its limits
+## Д. Сглобяване на всичко — и неговите граници
 
-[[quantum-mechanics-vault/18 Hydrogen atom and spectra|18 Hydrogen atom and spectra]]
+[[quantum-mechanics-vault/18 Водороден атом и спектри|18 Водороден атом и спектри]]
 
-[[quantum-mechanics-vault/19 Measurement problem and decoherence|19 Measurement problem and decoherence]]
+[[quantum-mechanics-vault/19 Проблемът за измерването и декохерентност|19 Проблемът за измерването и декохерентност]]
 
-[[quantum-mechanics-vault/20 Formula sheet|20 Formula sheet]]
+[[quantum-mechanics-vault/20 Таблица с формули|20 Таблица с формули]]
 
-[[quantum-mechanics-vault/21 Problems|21 Problems]]
+[[quantum-mechanics-vault/21 Задачи|21 Задачи]]
 
-[[quantum-mechanics-vault/Glossary|Glossary]]
+[[quantum-mechanics-vault/Речник|Речник]]
