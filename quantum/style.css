@@ -1,0 +1,59 @@
+/* Допълнение към /style.css за визуализациите */
+:root { --forbidden: #d9730d; --line: #d5d5d5; --plot-bg: #ffffff; --muted-wave: #8a8a8a; }
+[data-theme="dark"] { color-scheme: dark; --forbidden: #e08a2e; --line: #3a3a3a; --plot-bg: #161616; --muted-wave: #8c8c8c; }
+
+.topline { display: flex; align-items: center; gap: 1rem; }
+.topline a { color: var(--accent-color); text-decoration: none; font-weight: 600; }
+.topline .toggle-switch { margin-left: auto; }
+h1 { font-family: 'Poppins', sans-serif; font-size: 1.8rem; line-height: 1.25; margin: 1rem 0 .5rem; }
+.lead { color: var(--secondary-text-color); margin: 0 0 1.25rem; max-width: 75ch; }
+
+.tabs { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+button {
+    font: inherit; font-size: .95rem; cursor: pointer; padding: .4rem .8rem; border-radius: 6px;
+    border: 1px solid var(--line); background: var(--surface-color); color: var(--primary-text-color);
+}
+button:hover { border-color: var(--accent-color); }
+button[aria-pressed="true"] { background: var(--accent-color); border-color: var(--accent-color); color: var(--background-color); }
+:focus-visible { outline: 2px solid var(--accent-color); outline-offset: 2px; }
+
+.controls { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-bottom: .75rem; }
+.controls label { display: flex; align-items: center; gap: .5rem; font-size: .95rem; }
+.controls input[type=range] { width: 140px; accent-color: var(--accent-color); }
+.controls input[type=checkbox] { accent-color: var(--accent-color); }
+.controls output { min-width: 2.6em; font-variant-numeric: tabular-nums; font-weight: 600; }
+[hidden] { display: none !important; }
+
+.lab { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 1.25rem; align-items: start; }
+.plot { position: relative; }
+canvas { display: block; width: 100%; height: 520px; border: 1px solid var(--line); border-radius: 8px; background: var(--plot-bg); cursor: pointer; box-sizing: border-box; }
+canvas.drawing { cursor: crosshair; touch-action: none; }
+.tip {
+    position: absolute; pointer-events: none; padding: .3rem .6rem; font-size: .85rem; line-height: 1.4; white-space: nowrap;
+    background: var(--surface-color); border: 1px solid var(--line); border-radius: 6px; font-variant-numeric: tabular-nums;
+}
+.legend { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; margin-top: .5rem; font-size: .85rem; color: var(--secondary-text-color); }
+.legend i { display: inline-block; width: 18px; height: 0; border-top: 2px solid; margin-right: .4rem; vertical-align: middle; }
+.legend i.box { height: 10px; border: 0; opacity: .45; }
+
+.side h2 { font-size: 1.1rem; margin: 0 0 .5rem; }
+.side section + section { margin-top: 1.25rem; }
+.levels { max-height: 220px; overflow-y: auto; border: 1px solid var(--line); border-radius: 8px; }
+.levels button { display: flex; justify-content: space-between; width: 100%; border: 0; border-radius: 0; background: none; font-variant-numeric: tabular-nums; padding: .25rem .75rem; }
+.levels button:hover { background: var(--surface-color); }
+.levels button[aria-pressed="true"] { background: var(--accent-color); }
+.levels button:focus-visible { outline-offset: -2px; }
+.levels p { margin: 0; padding: .75rem; color: var(--secondary-text-color); }
+dl { display: grid; grid-template-columns: 1fr auto; gap: .2rem .75rem; margin: 0; font-size: .95rem; }
+dt { color: var(--secondary-text-color); }
+dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+
+.about { background: var(--surface-color); border-radius: 10px; padding: 1rem 1.25rem; margin-top: 1.25rem; }
+.about p { margin: .4rem 0; max-width: 80ch; }
+.about .formula { font-family: Georgia, 'Noto Serif', serif; font-size: 1.1rem; }
+.fine { font-size: .9rem; color: var(--secondary-text-color); max-width: 85ch; }
+
+@media (max-width: 900px) {
+    .lab { grid-template-columns: minmax(0, 1fr); }
+    canvas { height: 420px; }
+}
