@@ -1,6 +1,7 @@
 const vaultFolder = 'vault/';
 let fileMap = []; // Will hold list of files with paths
 let flatFileMap = []; // Will hold flattened list for quick lookups
+let currentFile = null; // Path of the open note
 
 // Initialize
 document.addEventListener('DOMContentLoaded', async () => {
@@ -156,9 +157,8 @@ async function loadNote(noteName) {
     
     const fullPath = `${vaultFolder}${filePath}`;
     
-    // Display the note name without path for title
-    const displayName = filePath.split('/').pop().replace('.md', '');
-    document.getElementById('current-note-title').textContent = displayName;
+    const title = document.getElementById('current-note-title');
+    title.textContent = noteTitle(filePath);
     
     // Update Download Button
     const dlBtn = document.getElementById('download-btn');
@@ -170,14 +170,14 @@ async function loadNote(noteName) {
         const text = await res.text();
         // Strip a leading YAML frontmatter block (--- ... ---) so it is not
         // rendered as body text; notes without one are unaffected.
-        const content = text.replace(/^---[ \t]*\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n/, '');
+        const content = unfoldLooseSolutions(text.replace(/^---[ \t]*\r?\n[\s\S]*?\r?\n---[ \t]*\r?\n/, ''));
 
         const mathTokenizer = {
           name: 'math',
           level: 'inline',
           start(src) { return src.indexOf('$'); },
           tokenizer(src) {
-            const rule = /^\$([^$]+)\$/; // Matches $formula$
+            const rule = /^(?:\$\$[^$]+\$\$|\$[^$]+\$)/; // $$formula$$ or $formula$
             const match = rule.exec(src);
             if (match) {
               return {
@@ -208,6 +208,10 @@ async function loadNote(noteName) {
         
         const output = document.getElementById('markdown-output');
         output.innerHTML = html;
+        renderCallouts(output);
+        renderCaptions(output);
+        // Notes that start with their own heading do not need a second title
+        title.hidden = !!output.querySelector(':scope > h1:first-child');
         
         // Render Math (KaTeX)
         renderMathInElement(output, {
@@ -217,8 +221,9 @@ async function loadNote(noteName) {
             ]
         });
 
-        // Close mobile sidebar if open
-        document.getElementById('sidebar').classList.remove('open');
+        markCurrent(filePath);
+        window.scrollTo(0, 0);
+        toggleSidebar(false);
 
     } catch (err) {
         document.getElementById('markdown-output').innerHTML = `<h1>404</h1><p>Бележката "${noteName}" не е намерена.</p>`;
@@ -286,20 +291,112 @@ function setupEventListeners() {
         const term = e.target.value.toLowerCase();
         if (term === '') {
             renderSidebar(fileMap);
+            markCurrent(currentFile);
             return;
         }
         
         // Filter both files and directories
         const filtered = filterFileMap(fileMap, term);
         renderSidebar(filtered);
+        // Show the matches instead of closed folders
+        document.querySelectorAll('#file-list details').forEach((d) => { d.open = true; });
+        markCurrent();
     });
 
     // Mobile Menu
-    document.getElementById('menu-btn').addEventListener('click', () => {
-        document.getElementById('sidebar').classList.toggle('open');
+    document.getElementById('menu-btn').addEventListener('click', () => toggleSidebar());
+    document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape') toggleSidebar(false);
     });
-    document.getElementById('menu-btn2').addEventListener('click', () => {
-        document.getElementById('sidebar').classList.toggle('open');
+
+    // Light / dark theme (same localStorage key as the rest of the site)
+    document.getElementById('theme').addEventListener('click', () => {
+        const root = document.documentElement;
+        root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+    });
+}
+
+function toggleSidebar(open) {
+    const isOpen = document.body.classList.toggle('menu', open);
+    document.getElementById('menu-btn').setAttribute('aria-expanded', isOpen);
+}
+
+// Title above a note: the file name, or the folder name for index files
+function noteTitle(filePath) {
+    const parts = filePath.replace('.md', '').split('/');
+    const name = parts.pop();
+    return name === 'index' ? (parts.pop() || 'Записки') : name;
+}
+
+// Highlight the open note in the sidebar and unfold the folders above it
+function markCurrent(filePath) {
+    currentFile = filePath || currentFile;
+    document.querySelectorAll('#file-list a').forEach((a) => {
+        const isCurrent = a.dataset.filepath === currentFile;
+        a.classList.toggle('cur', isCurrent);
+        if (!isCurrent || !filePath) return;
+        for (let d = a.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
+        const sidebar = document.getElementById('sidebar');
+        const offset = a.getBoundingClientRect().top - sidebar.getBoundingClientRect().top;
+        if (offset < 0 || offset > sidebar.clientHeight - 30) sidebar.scrollTop += offset - sidebar.clientHeight / 2;
+    });
+}
+
+// Textbook figures: the caption and the number follow the image as two code
+// blocks (the first may be empty). Join them into one caption.
+function renderCaptions(root) {
+    root.querySelectorAll('pre').forEach((pre) => {
+        const number = pre.textContent.trim().match(/^`(Фиг\.[^`]*)`$/);
+        if (!number) return;
+        const before = pre.previousElementSibling;
+        const isText = before && before.nodeName === 'PRE';
+        const text = isText ? before.textContent.trim() : '';
+        const caption = document.createElement('p');
+        caption.className = 'caption';
+        caption.textContent = number[1] + (text ? '. ' + text : '');
+        if (isText) before.remove();
+        pre.replaceWith(caption);
+    });
+}
+
+// Many textbook solutions quote only their title line and nothing marks where
+// they end. Folding would hide just the first paragraph, so show a plain label.
+function unfoldLooseSolutions(md) {
+    return md.replace(/^> ?\[!\w+\][-+][ \t]*(.*)\r?\n(?!>)/gm, '\n**$1**\n\n');
+}
+
+// Obsidian callouts:  > [!note]- Title   ("-" folded, "+" foldable and open)
+function renderCallouts(root) {
+    // innermost first, so nested callouts are ready before their parent moves them
+    [...root.querySelectorAll('blockquote')].reverse().forEach((quote) => {
+        const first = quote.firstElementChild;
+        const start = first && first.firstChild;
+        const match = start && start.nodeType === 3 && start.data.match(/^\s*\[!([\w-]+)\]([-+]?)[ \t]*/);
+        if (!match) return;
+        start.data = start.data.slice(match[0].length);
+
+        // The title is the rest of the first line; what follows stays in the body
+        const box = document.createElement(match[2] ? 'details' : 'section');
+        const title = document.createElement(match[2] ? 'summary' : 'div');
+        box.className = 'callout ' + match[1].toLowerCase();
+        box.open = match[2] === '+';
+        title.className = 'title';
+        while (first.firstChild) {
+            const node = first.firstChild;
+            const lineEnd = node.nodeType === 3 ? node.data.indexOf('\n') : -1;
+            if (lineEnd >= 0) {
+                title.append(node.data.slice(0, lineEnd));
+                node.data = node.data.slice(lineEnd + 1);
+                break;
+            }
+            if (node.nodeName === 'BR') { node.remove(); break; }
+            title.append(node);
+        }
+        if (!title.textContent.trim()) title.textContent = match[1];
+        if (!first.textContent.trim() && !first.children.length) first.remove();
+        box.append(title, ...quote.childNodes);
+        quote.replaceWith(box);
     });
 }
 
