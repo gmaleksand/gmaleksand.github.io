@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Теория за IPhO</title>
+<meta name="description" content="Пълен теоретичен курс по физика по програмата на Международната олимпиада, с решени задачи и интерактивни симулации.">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.css">
+<link rel="stylesheet" href="assets/style.css">
+<script>
+  /* темата се избира преди първото рисуване; ключът е общ за целия сайт */
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem("theme") ||
+      (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+  } catch (e) { document.documentElement.dataset.theme = "light"; }
+</script>
+</head>
+<body>
+<header class="topbar">
+  <button id="menu" aria-label="Съдържание" aria-expanded="false">☰</button>
+  <a class="brand" href="#">Теория за IPhO</a>
+  <span class="spacer"></span>
+  <a class="home" href="../">gmaleksand</a>
+  <button id="theme" aria-label="Смени светла / тъмна тема">◐</button>
+</header>
+<div class="shell">
+  <nav id="toc" aria-label="Съдържание"></nav>
+  <main id="main" tabindex="-1"><p class="muted">Зареждане…</p></main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/marked@15.0.12/marked.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/katex@0.16.22/dist/katex.min.js"></script>
+<script src="assets/chapters.js"></script>
+<script src="assets/syllabus.js"></script>
+<script src="assets/kit.js"></script>
+<script src="assets/widgets/math.js"></script>
+<script src="assets/widgets/mechanics.js"></script>
+<script src="assets/widgets/em.js"></script>
+<script src="assets/widgets/waves.js"></script>
+<script src="assets/widgets/modern.js"></script>
+<script src="assets/widgets/thermo.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
