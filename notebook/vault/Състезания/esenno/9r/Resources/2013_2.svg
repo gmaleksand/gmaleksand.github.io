@@ -1,52 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="65 570 375 85" width="375" height="85">
-  <defs>
-    <radialGradient id="sphere" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fff"/>
-      <stop offset="55%" stop-color="#888"/>
-      <stop offset="100%" stop-color="#000"/>
-    </radialGradient>
-    <marker id="arrow" viewBox="0 0 10 10" refX="7" refY="5"
-            markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
-      <path d="M0 1 L10 5 L0 9 L2.5 5 Z" fill="#000"/>
-    </marker>
-    <marker id="dim-arrow" viewBox="0 0 10 10" refX="8" refY="5"
-            markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M0 0 L10 5 L0 10 L2.5 5 Z" fill="#000"/>
-    </marker>
-  </defs>
-  <line x1="70" y1="611.7" x2="431.4" y2="611.7" stroke="#000" stroke-width="1"/>
-  <line x1="115" y1="611.7" x2="97" y2="611.7" stroke="#000" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <line x1="120" y1="611.7" x2="138" y2="611.7" stroke="#000" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <circle cx="117.5" cy="611.7" r="2.3" fill="#fff" stroke="#000" stroke-width="0.6"/>
-  <circle cx="238" cy="611.7" r="5.3" fill="url(#sphere)" stroke="#000" stroke-width="0.4"/>
-  <path  d="M235 611.1  h2.35 v-2.35 h1.3 v2.35 h2.35 v1.3 h-2.35 v2.35 h-1.3 v-2.35 h-2.35 v-1.3" stroke="#000" fill="#fff" stroke-width="0.25"/>
-  <line x1="272.5" y1="607.3" x2="313" y2="607.3" stroke="#000" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <line x1="272.5" y1="616.1" x2="315" y2="616.1" stroke="#000" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <circle cx="273.6" cy="611.7" r="2.3" fill="#fff" stroke="#000" stroke-width="0.6"/>
-  <circle cx="330.5" cy="611.7" r="5.3" fill="url(#sphere)" stroke="#000" stroke-width="0.4"/>
-  <path  d="M326.8 611  h7.4 v1.4 h-7.4 v-1.4" stroke="#000" fill="#fff" stroke-width="0.25"/>
-  <!--<line x1="326.8" y1="611.7" x2="334.2" y2="611.7" stroke="#fff" stroke-width="1.3"/>-->
-  <line x1="385" y1="611.7" x2="353" y2="611.7" stroke="#000" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <line x1="390" y1="611.7" x2="402" y2="611.7" stroke="#000" stroke-width="1.5" marker-end="url(#arrow)"/>
-  <circle cx="387.4" cy="611.7" r="2.3" fill="#fff" stroke="#000" stroke-width="0.6"/>
-  <path d="M238 580.3 v11.7 M330.5 580.3 v11.7" stroke="#000" stroke-width="0.5"/>
-  <line x1="239.5" y1="586.2" x2="329" y2="586.2" stroke="#000" stroke-width="0.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
-  <path d="M117.5 631 v11.7 M238 631 v11.7" stroke="#000" stroke-width="0.5"/>
-  <line x1="119" y1="636.9" x2="236.5" y2="636.9" stroke="#000" stroke-width="0.5" marker-start="url(#dim-arrow)" marker-end="url(#dim-arrow)"/>
-  <g font-family="sans-serif" font-size="11" text-anchor="middle" fill="#000">
-    <text x="98" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">2</tspan></text>
-    <text x="139" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">1</tspan></text>
-    <text x="117.5" y="625" font-style="italic">A</text>
-    <text x="238" y="603.5">1</text>
-    <text x="237.5" y="625" font-style="italic">q</text>
-    <text x="297" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">1</tspan></text>
-    <text x="297" y="628"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">2</tspan></text>
-    <text x="330.5" y="603.5">2</text>
-    <text x="329" y="625">−2<tspan font-style="italic">q</tspan></text>
-    <text x="364" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">2</tspan></text>
-    <text x="398" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">1</tspan></text>
-    <text x="428" y="625" font-style="italic">a</text>
-    <text x="284" y="584" font-style="italic">L</text>
-    <text x="177.5" y="649" font-style="italic">x</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="375" height="85" viewBox="65 570 375 85" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<marker id="a" markerHeight="5.5" markerWidth="5.5" orient="auto-start-reverse" refX="7" refY="5" viewBox="0 0 10 10">
+<path d="m0 1 10 4L0 9l2.5-4Z"/>
+</marker>
+<marker id="c" markerHeight="7" markerWidth="7" orient="auto-start-reverse" refX="8" refY="5" viewBox="0 0 10 10">
+<path d="m0 0 10 5-10 5 2.5-5Z"/>
+</marker>
+<radialGradient id="b" cx="50%" cy="50%" r="50%">
+<stop offset="0%" stop-color="#fff"/>
+<stop offset="55%" stop-color="#888"/>
+<stop offset="100%"/>
+</radialGradient>
+</defs>
+<path stroke="#000" d="M70 611.7h361.4"/>
+<path stroke="#000" stroke-width="1.5" marker-end="url(#a)" d="M115 611.7H97"/>
+<path stroke="#000" stroke-width="1.5" marker-end="url(#a)" d="M120 611.7h18"/>
+<circle cx="117.5" cy="611.7" r="2.3" fill="#fff" stroke="#000" stroke-width=".6"/>
+<circle cx="238" cy="611.7" r="5.3" fill="url(#b)" stroke="#000" stroke-width=".4"/>
+<path fill="#fff" stroke="#000" stroke-width=".3" d="M235 611.1h2.4v-2.3h1.2v2.3h2.4v1.3h-2.3v2.4h-1.3v-2.4H235v-1.3"/>
+<path stroke="#000" stroke-width="1.5" marker-end="url(#a)" d="M272.5 607.3H313"/>
+<path stroke="#000" stroke-width="1.5" marker-end="url(#a)" d="M272.5 616.1H315"/>
+<circle cx="273.6" cy="611.7" r="2.3" fill="#fff" stroke="#000" stroke-width=".6"/>
+<circle cx="330.5" cy="611.7" r="5.3" fill="url(#b)" stroke="#000" stroke-width=".4"/>
+<path fill="#fff" stroke="#000" stroke-width=".3" d="M326.8 611h7.4v1.4h-7.4V611"/>
+<path stroke="#000" stroke-width="1.5" marker-end="url(#a)" d="M385 611.7h-32"/>
+<path stroke="#000" stroke-width="1.5" marker-end="url(#a)" d="M390 611.7h12"/>
+<circle cx="387.4" cy="611.7" r="2.3" fill="#fff" stroke="#000" stroke-width=".6"/>
+<path stroke="#000" stroke-width=".5" d="M238 580.3V592m92.5-11.7V592"/>
+<path stroke="#000" stroke-width=".5" marker-end="url(#c)" marker-start="url(#c)" d="M239.5 586.2H329"/>
+<path stroke="#000" stroke-width=".5" d="M117.5 631v11.7M238 631v11.7"/>
+<path stroke="#000" stroke-width=".5" marker-end="url(#c)" marker-start="url(#c)" d="M119 636.9h117.5"/>
+<g font-family="sans-serif" font-size="11" text-anchor="middle">
+<text x="98" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">2</tspan></text>
+<text x="139" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">1</tspan></text>
+<text x="117.5" y="625" font-style="italic">A</text>
+<text x="238" y="603.5">1</text>
+<text x="237.5" y="625" font-style="italic">q</text>
+<text x="297" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">1</tspan></text>
+<text x="297" y="628"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">2</tspan></text>
+<text x="330.5" y="603.5">2</text>
+<text x="329" y="625">−2<tspan font-style="italic">q</tspan></text>
+<text x="364" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">2</tspan></text>
+<text x="398" y="603"><tspan font-style="italic">E</tspan><tspan dy="2" font-size="7.5">1</tspan></text>
+<text x="428" y="625" font-style="italic">a</text>
+<text x="284" y="584" font-style="italic">L</text>
+<text x="177.5" y="649" font-style="italic">x</text>
+</g>
 </svg>

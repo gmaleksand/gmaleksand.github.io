@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="453.2" height="93.6" viewBox="143 67 453.2 93.6">
+<defs>
+<clipPath id="a">
+<path d="M144.5 70.8h1.5V158h-1.5Zm0 0"/>
+</clipPath>
+<clipPath id="b">
+<path d="M231 70.8h1.3V158H231Zm0 0"/>
+</clipPath>
+<clipPath id="c">
+<path d="M144.5 156h87.8v2.1h-87.8Zm0 0"/>
+</clipPath>
+<clipPath id="d">
+<path d="M186 143h46.3v15H186Zm0 0"/>
+</clipPath>
+<clipPath id="e">
+<path d="M187 78h45.3v78H187Zm0 0"/>
+</clipPath>
+<clipPath id="h">
+<path d="M380 70.9h1V159h-1Zm0 0"/>
+</clipPath>
+<clipPath id="i">
+<path d="M466 70.9h1.2V159H466Zm0 0"/>
+</clipPath>
+<clipPath id="j">
+<path d="M380 157h87.2v2H380Zm0 0"/>
+</clipPath>
+<clipPath id="k">
+<path d="M421 113h46.2v45H421Zm0 0"/>
+</clipPath>
+<clipPath id="l">
+<path d="M380 112h87.2v44H380Zm0 0"/>
+</clipPath>
+<clipPath id="m">
+<path d="M380 114h46v45h-46Zm0 0"/>
+</clipPath>
+<path id="f" d="M5-.4v.2l-.1.1h-.1V0H1v-.8h1.6V-6l-1.3.8H1v-.7l1.7-1h.7v6h1.3l.1.1.1.2zm0 0"/>
+<path id="g" d="m5-.4-.1.2v.1h-.1l-.1.1h-4v-.8L.8-1l1.4-1.4L3.3-4l.3-1-.3-.8-.4-.2-.5-.1h-.6l-.7.4-.2.1H.7v-.8l.3-.1.4-.2L2.6-7l.9.1.6.4.4.6v1.3l-.2.7-.6.8-.9 1L1.7-.7h3l.1.1v.2zm0 0"/>
+<path id="n" d="m4.9-2-.2.9-.5.6-.7.5a3 3 0 0 1-1.7 0L.7-.4.5-.5v-.6H1l.3.2.6.2H3l.5-.3.3-.4v-1l-.4-.4-.6-.3H1.4v-.1l-.1-.1v-.5h.8l.6-.2a1 1 0 0 0 .9-1.2l-.1-.4-.2-.3-.4-.2-.5-.1H2l-.8.5H.8v-.7l.3-.2A3 3 0 0 1 2.6-7l.9.1.5.4.4.5.1.7-.3 1.1-.4.4-.5.2.6.2q.3 0 .5.3t.3.5zm0 0"/>
+</defs>
+<path fill-rule="evenodd" d="M305.8 241h.5V70.8h-.5Zm0 0"/>
+<g clip-path="url(#a)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="M1.5 145.1V1.1" transform="matrix(.6027 0 0 -.6002 144.5 158.1)"/>
+</g>
+<g clip-path="url(#b)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="M144.9 145.1V1.1" transform="matrix(.6027 0 0 -.6002 144.5 158.1)"/>
+</g>
+<g clip-path="url(#c)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="M1.5 1.1 146.3 1" transform="matrix(.6027 0 0 -.6002 144.5 158.1)"/>
+</g>
+<g clip-path="url(#d)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M70.5 1.7C94.9 12.8 119.3 24 143.7 24s48.8-11 73.2-22.2" transform="matrix(.6027 0 0 -.6002 144.5 158.1)"/>
+</g>
+<path d="m214.4 146.4 10.9-2.4v.4l-10.8 2.3Zm7-3.7 4.3 1.4-3.3 3a.2.2 0 1 1-.3-.2l3.1-2.8v.3l-4-1.3v-.2zM203.7 115l-2.3 7-.4-.1 2.4-7Zm.8 4.3-3.4 3-1-4.4.2-.3q.2 0 .2.2l.9 4h-.3l3.1-2.8h.3zm8.7 27.5-8.5 3.3v-.3l8.4-3.3Zm-4.4 4-4.5-.7 2.8-3.6h.3v.3l-2.6 3.2v-.3l4 .7.2.2zm0 0"/>
+<g clip-path="url(#e)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M71.1 4.1c24.4 64.2 48.8 128.4 73.2 128.4s48.8-64.2 73.2-128.4" transform="matrix(.6027 0 0 -.6002 144.5 158.1)"/>
+</g>
+<path d="m209.6 102 4.2-7 .3.2-4.2 7Zm.6-5 4-2.2v4.5l-.3.2-.2-.2V95l.4.2-3.7 2-.3-.1zm0 0"/>
+<use xlink:href="#f" x="214.8" y="137.5"/>
+<use xlink:href="#g" x="199.5" y="98.4"/>
+<g clip-path="url(#h)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="M.8 146.1V2.1" transform="matrix(.6023 0 0 -.6021 380 159)"/>
+</g>
+<g clip-path="url(#i)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="M144.2 146.1V2.1" transform="matrix(.6023 0 0 -.6021 380 159)"/>
+</g>
+<g clip-path="url(#j)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="m.8 2.1 144.8-.2" transform="matrix(.6023 0 0 -.6021 380 159)"/>
+</g>
+<g clip-path="url(#k)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M69.2 3.3c48 36 96 72 144 72s96-36 144-72" transform="matrix(.6023 0 0 -.6021 380 159)"/>
+</g>
+<g clip-path="url(#l)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M-70 5.7c48 36 96 72 144 72s96-36 144-72" transform="matrix(.6023 0 0 -.6021 380 159)"/>
+</g>
+<g clip-path="url(#m)">
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M-213.4 1c48 35.9 96 71.9 144 71.9s96-36 144-72" transform="matrix(.6023 0 0 -.6021 380 159)"/>
+</g>
+<path d="m443.5 141.3 5.1-3.7.2.3-5 3.6Zm1-3.3 4.5-.5-1.8 4.1-.2.1q-.2 0-.1-.2l1.6-3.9.2.3-4.1.4-.2-.1zm-47 .4 5 3.7-.2.3-5-3.7Zm3.4 0 1.8 4-4.4-.4-.2-.2.2-.1 4.2.4-.2.2-1.7-3.8.1-.2zm25.1-26h-5v-.4h5.1Zm-1.6 2-3.9-2.2 3.9-2.3.2.1v.3l-3.6 2v-.2l3.6 2v.3q0 .2-.2 0m0 0"/>
+<use xlink:href="#n" x="428.4" y="103.6"/>
+</svg>

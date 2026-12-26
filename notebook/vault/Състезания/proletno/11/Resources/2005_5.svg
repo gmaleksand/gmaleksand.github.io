@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="209" height="118" viewBox="263 322 209 118">
+<defs>
+<path id="l" d="m3.4-.8-1 .8-.7.1q-.6 0-1-.4-.3-.3-.3-1L.6-2q.2-.4.8-.7l2-.8v-.3q0-.8-.2-1-.3-.4-.8-.4l-.6.2-.2.5v.3l-.1.5H.8l-.2-.5q0-.4.5-.9t1.5-.4q.8 0 1.2.2.3.1.5.6v2.8l.1 1 .1.2h.3l.5-.4v.3Q4.6.2 4 .2q-.3 0-.4-.3zm0-.4v-2l-1.1.5-.7.5-.2.7q0 .3.3.7l.5.2q.5 0 1.2-.6m0 0"/>
+<path id="h" d="m2-1.7 2.4-2.6-.2-.7-.5-.1v-.3H6v.3h-.5l-.2.2v4.4l.2.2H6V0H3.5v-.2q.6 0 .7-.2.2-.2.2-.9v-2.5L2-1l.2.7.5.2V0H.4v-.2q.5 0 .6-.2.2-.2.2-.9v-3.5L.7-5l-.5-.1v-.3h2.6v.3h-.6l-.2.2v.8Zm0 0"/>
+<path id="j" d="M1.5-1.1q.3 0 .5.2l.1.4L2 0l-.5.2L1 0 .8-.5a.6.6 0 0 1 .7-.6m0 0"/>
+<path id="g" d="m2.5-7.7 1.6-.6h.2V-5q.6-.6 1.1-.5.8 0 1.3.8t.5 2-.5 2-1.3.9-1-.5V2q0 .2.2.3h.8v.3H2.5v-.3l.8-.1.1-.9V-.3q-.4.5-1 .5Q1.6.2 1-.7t-.5-2 .5-2 1.4-.8q.6 0 1 .5v-2.4L3-7.6l-.4.1Zm1 3.3q-.4-.7-1-.7-.4 0-.7.6a5 5 0 0 0-.3 2q0 1 .3 1.7t.8.6.8-.6ZM4.2-1a1 1 0 0 0 .9.7q.4 0 .7-.6t.3-1.8q0-2.5-1-2.5-.4 0-.9.4Zm0 0"/>
+<path id="i" d="m4.6-5.4.2 1.5h-.2q-.2-.7-.5-.9Q4-5 3.1-5h-1v4.5l.2.2H3V0H.2v-.2q.6 0 .7-.2.2-.2.2-.9v-3.5L.7-5l-.6-.1v-.3Zm0 0"/>
+<path id="k" d="M5.5-1.5 4.9 0H.3v-.2a21 21 0 0 0 2.9-3A4 4 0 0 0 4-5.6q0-.8-.5-1.2-.4-.5-1-.5T1.4-7L.7-6H.5q0-1 .7-1.6t1.6-.6 1.6.6q.6.7.6 1.5 0 .6-.3 1.2-.4 1-1.4 2l-1.8 2h2l1-.1.4-.2.4-.4Zm0 0"/>
+<path id="b" d="M6.8-.2q-.7 0-1-.8L4.7-4c1-.2 1.3-.4 1.7-.7q.6-.6.6-1.4 0-1.7-2.5-1.7h-3v.2l.8.1.1.4-.1.7L.8-1q-.1.9-1 1h3v-.2q-1 0-.8-.5v-.7L2.9-4h.7L5 0h1.8Zm-3.1-7q0-.3.6-.3 1.5 0 1.5 1.4 0 1.8-2.3 1.8H3Zm0 0"/>
+<path id="a" d="M7.6-7.8h-6v.2q1.1 0 1 .5l-.2.7L1-1q-.1.9-1 1h6l.8-2h-.2Q5.8-1 5.2-.7q-.7.3-2.1.3-1 0-1-.4l.4-1.7L3-4h1l.8.1v1.1H5l.8-2.7h-.2c-.4 1-.5 1-1.6 1H3L3.8-7q0-.4.9-.3c1.9 0 2.3.1 2.3.8v.6h.2Zm0 0"/>
+<path id="d" d="m3.8-1-.1-.1q-.3.6-.7.5H1L2.4-2q1-1.1 1-2 0-1.3-1.5-1.4-.6 0-1.1.5-.4.3-.5 1l.1.1q.4-1.1 1.2-1 1 0 1.1 1.1 0 1-1 2L.2 0h3.2Zm0 0"/>
+<path id="c" d="M1 0h2.2v-.1q-1 0-.8-.5v-4.8l-1.5.7v.1l.6-.2.2.4v3.7q.1.7-.7.6Zm0 0"/>
+<path id="e" d="M7-.2q-.5.2-.9-.9L3.7-6.7h-.2L1.4-1.8C.8-.4.6-.2.2-.2V0h2v-.2q-.9 0-.8-.4l.1-.4.5-1.2h2.6l.4 1 .2.7q0 .3-.7.3V0H7ZM2.2-2.6l1.1-2.7 1.2 2.7Zm0 0"/>
+<path id="f" d="M7-6.6H4.8v.2q.7 0 .7.4l-.2.8L4-1.6 2.5-5 2-6q0-.4.4-.4h.3v-.2H.2v.2q.5-.1 1 1L3.7.1h.1L6-5.5q.3-1 1-1Zm0 0"/>
+</defs>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M274.8 350h70m2.8 0h114.3m-114.3-11.5v21m-2.8-13.7v8.4"/>
+<use xlink:href="#a" x="333.4" y="343.9"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".8" d="M281.5 388.6h43.3v-14h-43.3Zm85.3 0H410v-14h-43.3Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="8" stroke-width=".8" d="M366.8 388.6zm-42-8h42m-22 0v27.2m-63.3-27.2h-6.7m158.1 0H410M274.8 350v30.6"/>
+<use xlink:href="#b" x="297.1" y="368.5"/>
+<use xlink:href="#c" x="304.4" y="370"/>
+<use xlink:href="#b" x="382.4" y="368.5"/>
+<use xlink:href="#d" x="389.7" y="370"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="8" stroke-width=".8" d="M409 399.8a8 8 0 0 0-7.6 8c0 4.5 3.4 8.2 7.7 8.2 4.2 0 7.7-3.7 7.7-8.1a8 8 0 0 0-7.7-8.1m0 0"/>
+<use xlink:href="#e" x="404.8" y="410.7"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="8" stroke-width=".8" d="M436.6 372.5a8 8 0 0 0-7.7 8c0 4.5 3.5 8.1 7.7 8.1s7.7-3.6 7.7-8-3.5-8.1-7.7-8.1m0 0"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="8" stroke-width=".8" d="M401.4 407.6h-56.6m99.5-27h17.6m0-30.6v57.6m-45.1 0h45"/>
+<use xlink:href="#f" x="433.4" y="385.5"/>
+<use xlink:href="#g" x="361.8" y="433.2"/>
+<use xlink:href="#h" x="369.6" y="433.2"/>
+<use xlink:href="#i" x="376.1" y="433.2"/>
+<use xlink:href="#j" x="381" y="433.2"/>
+<use xlink:href="#k" x="384" y="433.2"/>
+<use xlink:href="#l" x="390" y="433.2"/>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134.1" height="80.1" viewBox="150 702 134.1 80.1" xmlns:xlink="http://www.w3.org/1999/xlink">
+<defs>
+<clipPath id="a">
+<path d="M189 736h31v31.2h-31Zm0 0"/>
+</clipPath>
+</defs>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="M171.2 703.8h98.2v48.6h-98.2Zm0 0"/>
+<path fill="#fff" fill-rule="evenodd" d="M202.2 748.7h5.1v8h-5.1Zm0 0"/>
+<g clip-path="url(#a)">
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="M215.3 743v7m3.6-3.5h-7m-15.3-.1h-7m17.8 20.8v-29.8"/>
+</g>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" stroke-width="2" d="M202 759.2v-14"/>
+<path fill="#fff" fill-rule="evenodd" d="M190 696.9h30.6v15h-30.5Zm0 0"/>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="M190 696.9h30.6v15h-30.5Zm0 0"/>
+<path fill="#fff" fill-rule="evenodd" d="m163.9 739.6-.1-30.6h15v30.5Zm0 0"/>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="m163.9 739.6-.1-30.6h15v30.5Zm0 0"/>
+<path fill="#fff" fill-rule="evenodd" d="M262 740.8v-30.6h15v30.5Zm0 0"/>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="M262 740.8v-30.6h15v30.5Zm-26.4-37.2v49"/>
+<path fill="#fff" fill-rule="evenodd" d="M234.2 723.7h2.8V736h-2.8Zm0 0"/>
+<path fill="#fff" fill-rule="evenodd" d="M235.6 722.5a1.2 1.2 0 1 1 0 2.5 1.2 1.2 0 0 1 0-2.5"/>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="M235.6 722.5a1.2 1.2 0 1 1 0 2.5 1.2 1.2 0 0 1 0-2.5Zm-.8 12.5-6.8-10"/>
+<path fill="#fff" fill-rule="evenodd" d="M235.6 734.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4"/>
+<path fill="none" stroke="#231f20" stroke-miterlimit="2.6" d="M235.6 734.2a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Zm0 0"/>
+</svg>

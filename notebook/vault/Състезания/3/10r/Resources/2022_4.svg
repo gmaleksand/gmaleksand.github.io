@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="170.1" height="144.4" viewBox="62 487 170.1 144.4">
+<defs>
+<path id="a" d="M5.6-4.2q.8.3 1.3.8t.4 1.1-.2 1q-.1.5-.6.8l-1 .4-1.3.1H.6v-.4l.3-.1.2-.2v-6.6l-.2-.2-.3-.1V-8h4.8q.7.1 1 .4.4.2.6.5l.2.9q0 1.3-1.6 2m-1.8-.3q.6 0 .9-.2.3 0 .5-.4l.2-1q0-.4-.2-.7l-.5-.4-.9-.1H3v2.8ZM3-.7h.8l1-.1.5-.5.2-1-.1-.7a1 1 0 0 0-.9-.7l-.7-.1H3Zm0 0"/>
+<path id="d" d="M6.4-7.8v1.7h-.8l-.5-1-.8-.3q-.8 0-1.4.9-.4 1-.4 2.6t.4 2.5 1.3.8l.7-.1.4-.5.3-.8h.8v1.8L4 .1a4 4 0 0 1-2-.4q-.7-.5-1-1.4a6 6 0 0 1-.4-2.2q0-1.3.4-2.2t1.3-1.5 2-.5zm0 0"/>
+<path id="b" d="m4.8-3.6.5.5.3.8.1.7.1.6.2.4.3.2.4.1V0H5l-.3-1.2-.3-1.3-.1-.5-.2-.4-.3-.1H2.7l-.4 1.8v.4l-.1.5v.3l.2.1.4.1V0H.3l.1-.3.3-.1.2-.2.2-.4.1-.7 1-4.6.2-.9q0-.3-.2-.4l-.4-.1V-8h3.7l.7.3.4.4.3.5.1.6q0 .9-.5 1.6-.6.6-1.7 1m-1.3-.5q.9 0 1.3-.2t.8-.7A2 2 0 0 0 6-6.6L5.7-7l-.2-.3-.2-.1-.5-.2H3.6L2.8-4Zm0 0"/>
+<path id="e" d="M3-.7h.5l.1-.2.2-.3h.4L4 0H.6v-.2l.9-1.4 1-1.1.5-.5.2-.8v-.4L3-4.7l-.3-.2h-.4l-.7.2-.4.5H.8V-5l1.8-.4.7.1q.3 0 .5.3l.3.4v1.1l-.2.2-.2.3-.3.3-.3.4-.5.4q0 .3-.4.4l-.6.8Zm0 0"/>
+<path id="c" d="M3-1v.3h.1l.1.2h.3l.8.1V0H1v-.4h.9L2-.5h.1v-.2l.1-.4v-3.2h-.6l-.6.5L.9-4l-.1-.2 1-.6 1-.6h.3v1.1Zm0 0"/>
+</defs>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" d="M92 549.2h64m0-21.7h60.6"/>
+<use xlink:href="#a" x="65.6" y="580.9"/>
+<path d="M76.7 582.9h139.7v1H76.7Zm0 2.5a2 2 0 1 1 0-4 2 2 0 0 1 0 4m139.7-4a2 2 0 0 1 2 2 2 2 0 1 1-2-2m0 0"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" d="M132.1 588.5H163v-10h-31Zm0 0"/>
+<use xlink:href="#b" x="142.9" y="573.9"/>
+<use xlink:href="#c" x="150.1" y="576.3"/>
+<use xlink:href="#d" x="220.2" y="580.3"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="8" d="M216.9 617.1H76.7m.5-89.6v89.8"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" d="M132.6 622.2h30.9v-10h-30.9Zm0 0"/>
+<use xlink:href="#b" x="143.3" y="607.4"/>
+<use xlink:href="#c" x="150.4" y="609.8"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" d="M108.5 554.2h30.8v-10h-30.8Zm62.6-21.6h31v-10h-31Zm0 0"/>
+<use xlink:href="#b" x="118.8" y="539.3"/>
+<use xlink:href="#e" x="126.2" y="541.7"/>
+<use xlink:href="#b" x="181.4" y="518"/>
+<use xlink:href="#e" x="188.8" y="520.4"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="8" d="M216.5 527.2V617M76.2 527.2h16m0 22.3v-42.7m63.3 42.7v-42.7m-63.5 0h64"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" d="M108.5 512.3h30.8v-10h-30.8Zm0 0"/>
+<use xlink:href="#b" x="118.7" y="497.3"/>
+<use xlink:href="#e" x="126.1" y="499.7"/>
+</svg>

@@ -1,1 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="85.3" height="40" viewBox="91.6 704.6 85.3 40"><g><path fill="#fff" fill-rule="evenodd" d="M134.2 587.75c-29.27 0-53 22.27-53 49.75s23.73 49.75 53 49.75 53-22.27 53-49.75-23.73-49.75-53-49.75"/><path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M134.2 587.75c-29.27 0-53 22.27-53 49.75s23.73 49.75 53 49.75 53-22.27 53-49.75-23.73-49.75-53-49.75"/><path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75" d="M96.6 673.5v51m75.25-51v51m-75.25.05 75.25.05"/><path fill="none" stroke="#fff" stroke-linejoin="round" stroke-width="2.25" d="M130.9 724.05h5.7"/><path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".75" d="m130.85 709.65.05 29.95m5.7-22.55v15.35"/><path fill="#fff" fill-rule="evenodd" d="M134.2 587.75c-29.27 0-53 22.27-53 49.75s23.73 49.75 53 49.75 53-22.27 53-49.75-23.73-49.75-53-49.75"/><path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M134.2 587.75c-29.27 0-53 22.27-53 49.75s23.73 49.75 53 49.75 53-22.27 53-49.75-23.73-49.75-53-49.75"/></g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="85.3" height="40" viewBox="91.6 704.6 85.3 40">
+<g fill="none" stroke-linejoin="round">
+<path stroke="#000" stroke-linecap="round" stroke-width=".75" d="M96.6 673.5v51m75.25-51v51m-75.25.05 75.25.05"/>
+<path stroke="#fff" stroke-width="2.25" d="M130.9 724.05h5.7"/>
+<path stroke="#000" stroke-linecap="round" stroke-width=".75" d="m130.85 709.65.05 29.95m5.7-22.55v15.35"/>
+</g>
+</svg>

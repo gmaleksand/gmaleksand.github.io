@@ -1,54 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="595.32" height="200" viewBox="0 0 595.32 200">
-  <defs>
-    <path id="e" d="m7.63-5.44.43-2.33h-.25c-.1.2-.2.25-.43.25-.11 0-.24-.01-.49-.07a6 6 0 0 0-1.36-.2C3.02-7.8.77-5.46.77-2.85A2.9 2.9 0 0 0 3.83.2c1.2 0 2.14-.5 3.19-1.73l-.2-.17C5.78-.67 5.1-.31 4.13-.31c-1.3 0-2.04-.88-2.04-2.4 0-1.4.56-2.82 1.48-3.76.56-.58 1.3-.9 2.07-.9q1.6 0 1.8 1.89Zm0 0"/>
-    <path id="c" d="m0-3.16 1.08-.43h.14v.8a2 2 0 0 1 .53-.63q.28-.2.6-.19.53 0 .87.4a2 2 0 0 1 .44 1.34q0 .9-.52 1.5Q2.7.1 2.04.1q-.27 0-.48-.08-.16-.06-.34-.23V.86q0 .36.05.45a.3.3 0 0 0 .15.16q.1.06.4.06v.14H-.04v-.14h.1q.21.01.35-.08a.3.3 0 0 0 .11-.14q.05-.1.05-.47v-3.3q0-.35-.03-.45a.3.3 0 0 0-.1-.14.3.3 0 0 0-.18-.04l-.24.06Zm1.22.61v1.32q0 .42.03.54.06.25.27.4.19.16.53.16.38 0 .6-.3.32-.38.32-1.09 0-.8-.35-1.23a.8.8 0 0 0-.59-.31 1 1 0 0 0-.36.1q-.14.08-.45.41m0 0"/>
-    <path id="d" d="M6.23-1.27Q5.5-.55 4.75-.2q-.74.33-1.67.33-1.25 0-2-.6-.74-.6-.74-1.58 0-.85.61-1.5.6-.63 1.88-.89Q1.6-4.9 1.6-6q0-.87.84-1.52a3.2 3.2 0 0 1 2.02-.64q.86 0 1.23.35.4.33.4.6 0 .18-.3.54t-.4.36q-.17 0-.23-.44-.17-.96-.78-.97-.5 0-.89.55a2 2 0 0 0-.4 1.22q0 1.1 1.09 1.1.17 0 .23.02.06.01.06.1 0 .21-.09.48-.08.25-.2.25l-.3-.03-.42-.03q-.6 0-1.05.5-.44.5-.44 1.2 0 .76.52 1.27.51.5 1.28.5.64 0 1.28-.35.64-.33 1.17-.98Zm0 0"/>
-    <image xlink:href="data:image/webp;base64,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" id="b" width="83" height="220" x="0" y="0"/>
-  </defs>
-  <text x="279.93" y="194.47" font-family="Times New Roman" font-size="12" font-weight="bold">Фиг</text>
-  <text x="302.57" y="194.47" font-family="Times New Roman" font-size="12" font-weight="bold">. 3</text>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M.48 51.23h111.84V99.7H.48Zm0 0" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <use xlink:href="#b" transform="matrix(0 .36084 -.3612 0 503.2 76.05)"/>
-  <text x="427.57" y="121.87" font-family="Times New Roman" font-size="12" font-style="italic">p</text>
-  <text x="433.42" y="121.87" font-family="Times New Roman" font-size="12">-</text>
-  <text x="437.29" y="121.87" font-family="Times New Roman" font-size="12" font-style="italic">n</text>
-  <text x="443.14" y="121.87" font-family="Times New Roman" font-size="12">-преход</text>
-  <path fill="#fff" d="m463.22 105.23 8.82-9.13-.33-.32-8.82 9.13Zm10.08-6.55 1.96-6.24-6.16 2.17Zm0 0"/>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".48" d="m392.16 61.3 12.52 12.97" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path d="M475.36 73.01h25.47v.47h-25.47Zm5.76 2.89-6.37-2.65 6.38-2.66c.11-.04.25.02.3.13s0 .26-.12.3l-5.85 2.44v-.43l5.85 2.44c.12.05.17.19.12.31s-.19.18-.3.12m13.95-5.3 6.37 2.65-6.37 2.65q-.2.07-.31-.12a.24.24 0 0 1 .12-.31l5.85-2.44v.43l-5.85-2.44a.23.23 0 0 1-.12-.3c.06-.11.2-.17.31-.13m0 0"/>
-  <text x="489.36" y="68.48" font-family="Times New Roman" font-size="12" font-style="italic">f</text>
-  <path fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width=".48" d="m431.04 84.35 11.52-9.6" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path d="m497.37 96.86 14.51 12.24-.29.36-14.52-12.24Zm2.55 5.92-3.16-6.13 6.58 2.08c.12.04.18.17.14.29a.23.23 0 0 1-.29.15l-6.04-1.9.28-.34 2.9 5.64c.05.11.01.25-.1.31a.22.22 0 0 1-.31-.1m0 0"/>
-  <text x="509.49" y="105.02" font-family="Times New Roman" font-size="12" font-style="italic">R</text>
-  <path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="m78.72 109.79 17.76-10.32-17.76-10.32Zm0 0" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M96.48 109.79v-20.6" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path d="m152.39 62.18 6.85-6.84-.33-.34-6.86 6.85Zm8.06-4.25 2.07-6.21-6.2 2.07Zm-1.98 8 6.85-6.85-.33-.33-6.85 6.84Zm8.07-4.25 2.07-6.22-6.21 2.07Zm0 0"/>
-  <path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M18.24 92.03H64.8v16.32H18.24Zm0 0" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <text x="104.94" y="80.67" font-family="Times New Roman" font-size="12" font-style="italic">R</text>
-  <text x="144.38" y="102.5" font-family="Times New Roman" font-size="12">LED</text>
-  <path fill="#fff" fill-rule="evenodd" d="M117.58 133.97h6.09v-20.6h-6.09Zm0 0"/>
-  <path d="M118.4 113.43v20.6h-1.52v-20.6Zm6.08 5.03V129h-1.52v-10.54Zm74.32.3h53.84v-.47H198.8Zm52.86 2.69 5.85-2.93-5.85-2.92Zm0 0"/>
-  <path d="M198.57 118.5v-33.36h.47v33.35Zm-2.7-32.38 2.93-5.85 2.93 5.85Zm0 0"/>
-  <text x="253.15" y="130.32" font-family="Times New Roman" font-size="12" font-style="italic">U</text>
-  <text x="224.59" y="130.32" font-family="Times New Roman" font-size="12" font-style="italic">U</text>
-  <use xlink:href="#c" x="233.02" y="133.12"/>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M131.76 56.5v.5h32.16v36" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <text x="184.31" y="92.37" font-family="Times New Roman" font-size="12" font-style="italic">I</text>
-  <use xlink:href="#d" x="118.54" y="144.59"/>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M222.48 54.47h111.84v48.48H222.48Zm0 0" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="m300.72 112.91 17.76-10.26-17.76-10.26Zm0 0" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M318.48 112.91v-20.6" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <path d="m368.9 59.02 6.84-6.84-.33-.33-6.85 6.84Zm8.06-4.25 2.06-6.2-6.2 2.06Zm-1.98 8 6.84-6.85-.33-.33-6.85 6.84Zm8.06-4.25 2.07-6.22-6.2 2.07Zm0 0"/>
-  <path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" stroke-width=".96" d="M240.24 95.27h46.56v16.32h-46.56Zm0 0" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <text x="321.51" y="77.53" font-family="Times New Roman" font-size="12" font-style="italic">R</text>
-  <text x="360.93" y="99.36" font-family="Times New Roman" font-size="12">LED</text>
-  <path fill="#fff" fill-rule="evenodd" d="M334.09 130.8h6.08v-20.58h-6.08Zm0 0"/>
-  <path d="M334.9 110.28v20.59h-1.52v-20.6Zm6.09.35v20.35h-1.52v-20.35Zm0 0"/>
-  <use xlink:href="#e" x="334.15" y="142.65"/>
-  <path fill="#fff" fill-rule="evenodd" d="M305.53 128h13.58v-15.44h-13.58Zm0 0"/>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".72" d="m240.72 55.3 14.4 6.49" transform="matrix(.97525 0 0 -.97492 70.77 174.2)"/>
-  <text x="305.11" y="115.01" font-family="Times New Roman" font-size="12" font-style="italic">K</text>
-  <text x="187.82" y="161.39" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="bold">а</text>
-  <text x="334.92" y="164.5" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="bold">б</text>
-  <text x="457.88" y="161.55" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="bold">в</text>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="595.3" height="200" viewBox="0 0 595.3 200">
+<defs>
+<path id="e" d="m7.6-5.4.5-2.4h-.3q0 .3-.4.3h-.5l-1.4-.3C3-7.8.8-5.5.8-2.8a3 3 0 0 0 3 3Q5.6.2 7-1.5l-.2-.2Q5.4-.2 4.1-.3q-2 0-2-2.4Q2-5 3.6-6.5q.9-.8 2-.9 1.6 0 1.8 2Zm0 0"/>
+<path id="b" d="m0-3.2 1-.4h.2v.8l.6-.6q.2-.2.6-.2.5 0 .8.4A2 2 0 0 1 3.7-2q0 1-.6 1.5-.4.5-1 .5h-.5l-.4-.3v1.5l.2.2h.4v.2H0v-.2h.4l.1-.2V-3H0Zm1.2.7v1.8l.3.4q.2.2.6.2t.5-.3Q3-.8 3-1.5t-.4-1.3L2-3l-.3.1zm0 0"/>
+<path id="c" d="M6.2-1.3q-.7.8-1.5 1.1-.7.3-1.6.3-1.3 0-2-.6Q.3-1 .3-2T1-3.5q.6-.7 1.8-1Q1.6-4.8 1.6-6q0-.9.8-1.5a3 3 0 0 1 2-.7q1 0 1.3.4.4.3.4.6t-.3.5-.4.4q-.2 0-.2-.5-.2-1-.8-1-.5 0-1 .6L3.2-6q0 1.1 1 1.1h.3v.6l-.2.3h-.7q-.6 0-1 .4T2-2.4 2.5-1t1.3.5T5-.8q.7-.4 1.2-1Zm0 0"/>
+<image xlink:href="data:image/webp;base64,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" id="a" width="83" height="220" x="0" y="0"/>
+</defs>
+<text x="279.9" y="194.5" font-family="Times New Roman" font-size="12" font-weight="bold">Фиг</text>
+<text x="302.6" y="194.5" font-family="Times New Roman" font-size="12" font-weight="bold">. 3</text>
+<path fill="none" stroke="#000" stroke-miterlimit="10" d="M.5 51.2h111.8v48.5H.5Zm0 0" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<use xlink:href="#a" transform="matrix(0 .3608 -.3612 0 503.2 76)"/>
+<text x="427.6" y="121.9" font-family="Times New Roman" font-size="12" font-style="italic">p</text>
+<text x="433.4" y="121.9" font-family="Times New Roman" font-size="12">-</text>
+<text x="437.3" y="121.9" font-family="Times New Roman" font-size="12" font-style="italic">n</text>
+<text x="443.1" y="121.9" font-family="Times New Roman" font-size="12">-преход</text>
+<path fill="#fff" d="m463.2 105.2 8.8-9.1-.3-.3-8.8 9.1Zm10.1-6.5 2-6.3-6.2 2.2Zm0 0"/>
+<path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".5" d="m392.2 61.3 12.5 13" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path d="M475.4 73h25.4v.5h-25.4Zm5.6 3-6.4-2.6 6.4-2.7.3.1v.3l-6 2.5V73l6 2.5v.3l-.3.1m14-5.3 6.3 2.7-6.3 2.6-.3-.1v-.3l6-2.5v.5l-6-2.5v-.3zm0 0"/>
+<text x="489.4" y="68.5" font-family="Times New Roman" font-size="12" font-style="italic">f</text>
+<path fill="none" stroke="#fff" stroke-miterlimit="10" stroke-width=".5" d="m431 84.4 11.6-9.7" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path d="m497.4 96.9 14.5 12.2-.3.4L497 97.2Zm2.5 5.9-3.1-6.1 6.5 2q.3 0 .2.3a.2.2 0 0 1-.3.2l-6-2 .2-.3 3 5.7-.2.3zm0 0"/>
+<text x="509.5" y="105" font-family="Times New Roman" font-size="12" font-style="italic">R</text>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" d="m78.7 109.8 17.8-10.3L78.7 89Zm0 0" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path fill="none" stroke="#000" stroke-miterlimit="10" d="M96.5 109.8V89.2" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path d="m152.4 62.2 6.8-6.9-.3-.3-6.9 6.9Zm8-4.3 2.1-6.2-6.2 2Zm-2 8 7-6.8-.4-.3-6.9 6.8Zm8.1-4.2 2.1-6.2-6.2 2Zm0 0"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" d="M18.2 92h46.6v16.4H18.2Zm0 0" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<text x="104.9" y="80.7" font-family="Times New Roman" font-size="12" font-style="italic">R</text>
+<text x="144.4" y="102.5" font-family="Times New Roman" font-size="12">LED</text>
+<path fill="#fff" fill-rule="evenodd" d="M117.6 134h6v-20.6h-6Zm0 0"/>
+<path d="M118.4 113.4V134h-1.5v-20.6Zm6 5V129H123v-10.5Zm74.4.4h53.8v-.5h-53.8Zm52.9 2.7 5.8-3-5.8-2.9Zm0 0"/>
+<path d="M198.6 118.5V85.1h.4v33.4Zm-2.7-32.4 2.9-5.8 3 5.8Zm0 0"/>
+<text x="253.2" y="130.3" font-family="Times New Roman" font-size="12" font-style="italic">U</text>
+<text x="224.6" y="130.3" font-family="Times New Roman" font-size="12" font-style="italic">U</text>
+<use xlink:href="#b" x="233" y="133.1"/>
+<path fill="none" stroke="#000" stroke-miterlimit="10" d="M131.8 56.5v.5h32.1v36" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<text x="184.3" y="92.4" font-family="Times New Roman" font-size="12" font-style="italic">I</text>
+<use xlink:href="#c" x="118.5" y="144.6"/>
+<path fill="none" stroke="#000" stroke-miterlimit="10" d="M222.5 54.5h111.8v48.4H222.5Zm0 0" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" d="m300.7 113 17.8-10.4-17.8-10.2Zm0 0" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path fill="none" stroke="#000" stroke-miterlimit="10" d="M318.5 113V92.2" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<path d="m368.9 59 6.8-6.8-.3-.3-6.8 6.8Zm8-4.2 2.1-6.2-6.2 2Zm-2 8 7-6.9-.4-.3-6.9 6.8Zm8.1-4.3 2.1-6.2-6.2 2Zm0 0"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-miterlimit="10" d="M240.2 95.3h46.6v16.3h-46.6Zm0 0" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<text x="321.5" y="77.5" font-family="Times New Roman" font-size="12" font-style="italic">R</text>
+<text x="360.9" y="99.4" font-family="Times New Roman" font-size="12">LED</text>
+<path fill="#fff" fill-rule="evenodd" d="M334 130.8h6.2v-20.6H334Zm0 0"/>
+<path d="M334.9 110.3v20.6h-1.5v-20.6Zm6 .3V131h-1.4v-20.4Zm0 0"/>
+<use xlink:href="#e" x="334.1" y="142.7"/>
+<path fill="#fff" fill-rule="evenodd" d="M305.5 128h13.6v-15.4h-13.6Zm0 0"/>
+<path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".7" d="m240.7 55.3 14.4 6.5" transform="matrix(.9752 0 0 -.975 70.8 174.2)"/>
+<text x="305.1" y="115" font-family="Times New Roman" font-size="12" font-style="italic">K</text>
+<text x="187.8" y="161.4" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="bold">а</text>
+<text x="334.9" y="164.5" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="bold">б</text>
+<text x="457.9" y="161.6" font-family="Times New Roman" font-size="12" font-style="italic" font-weight="bold">в</text>
 </svg>

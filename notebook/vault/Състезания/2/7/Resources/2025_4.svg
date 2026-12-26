@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="276.7" height="137.8" viewBox="115 585 276.7 137.8">
+<defs>
+<path id="d" d="M5.4-.4v.3h-.1V0H1.1L1-.3v-.5l.2-.1h1.5v-5.8l-1.4.9H1v-.8l1.8-1 .2-.1h.7v6.8h1.5v.1l.1.1zm0 0"/>
+<path id="e" d="M5.4-.4v.2l-.1.2H.7v-1l.2-.2 1.5-1.5 1.3-1.8.2-.6v-1l-.3-.4-.4-.3-.5-.1-.7.1-.5.2-.3.2-.2.1H.7V-7H1q0-.2.2-.2l.4-.2a3 3 0 0 1 2.2-.1q.4 0 .7.4l.4.6.2.8L5-5l-.3.8-.6 1-1 1L1.9-.8h3.3l.2.2zm0 0"/>
+<path id="f" d="m5.4-2.2-.2 1-.5.7-.9.5A4 4 0 0 1 2 0L1-.3.8-.4H.7v-.9H1a4 4 0 0 0 1.7.6l.6-.1q.3 0 .5-.3t.3-.4a1 1 0 0 0 0-1.1q0-.3-.4-.5l-.6-.3H1.6v-.1h-.2v-.7h.9l.7-.2q.3 0 .5-.3l.3-.4.1-.6v-.4l-.3-.4-.4-.3H2.1l-1 .5H.9V-7H1q0-.2.2-.2l.4-.2.6-.2a3 3 0 0 1 1.6 0l.7.4.4.6.1.8v.6l-.4.6-1 .6.7.2.6.4.3.6zm0 0"/>
+<path id="g" d="M5.7-2.2v.4h-1V0l-.2.1h-.8v-1.7H.5l-.2-.1v-.9l.1-.1 2.8-4.6v-.1h.2l.2-.1h.9l.1.1v5h1zm-2-4.5L1.2-2.6h2.5Zm0 0"/>
+<path id="a" d="M117.3 587.3h251.5V734H117.3Zm0 0"/>
+<clipPath id="b">
+<use xlink:href="#a"/>
+</clipPath>
+<clipPath id="c">
+<use xlink:href="#a"/>
+</clipPath>
+</defs>
+<g clip-path="url(#b)">
+<path fill="#fff" fill-rule="evenodd" d="M113 738.5h260.2V583H113Zm0 0"/>
+</g>
+<path fill="#fff" fill-rule="evenodd" d="M123.8 712.7h238.6v-122H123.8Zm0 0"/>
+<path fill="none" stroke="#868686" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M9.3 59h329.4M9.3 87h329.4M9.3 114.7h329.4M9.3 143h329.4M9.3 171.1h329.4M9.3 199.3h329.4" transform="matrix(.7216 0 0 -.718 117.3 734.1)"/>
+<path fill="none" stroke="#b7b7b7" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M25.5 199.3V30.7m16.8 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7m16.2 168.6V30.7m33 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7m16.2 168.6V30.7m16.8 168.6V30.7" transform="matrix(.7216 0 0 -.718 117.3 734.1)"/>
+<path fill="none" stroke="#868686" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M173.7 199.3V30.7m165 168.6V30.7m-329.4 0v168.6m0-168.6h329.4m-329.4 0v-5.4m164.4 5.4v-5.4m165 5.4v-5.4" transform="matrix(.7216 0 0 -.718 117.3 734.1)"/>
+<g clip-path="url(#c)">
+<path fill="none" stroke="#868686" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M-5.7-5.9h360v216h-360Zm0 0" transform="matrix(.7216 0 0 -.718 117.3 734.1)"/>
+</g>
+<path d="M123.4 711.7h259v.5h-259Zm253.4-3.4 6.2 3.6-6.2 3.7-.4-.1v-.4l5.8-3.4v.5l-5.7-3.4-.1-.4q0-.1.4 0m0 0"/>
+<path fill="#4f81bd" fill-rule="evenodd" stroke="#385d8a" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.8" d="M18.9 26.7h3.6V113h-3.6Zm24.6 0h3.6V113h-3.6Zm99 0h3.6V113h-3.6Zm24.6 0h3.6V113h-3.6Zm0 0" transform="matrix(.9615 0 0 -.9598 116.7 737.6)"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M11.7 125.1a8.4 8.4 0 1 0 16.8 0 8.4 8.4 0 0 0-16.8 0Zm0 0" transform="matrix(.9615 0 0 -.9598 116.7 737.6)"/>
+<use xlink:href="#d" x="132.8" y="621.6"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M36.9 125.1a8.4 8.4 0 1 0 16.8 0 8.4 8.4 0 0 0-16.8 0Zm0 0" transform="matrix(.9615 0 0 -.9598 116.7 737.6)"/>
+<use xlink:href="#e" x="156.9" y="621.6"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M135.9 125.1a8.4 8.4 0 1 0 16.8 0 8.4 8.4 0 0 0-16.8 0Zm0 0" transform="matrix(.9615 0 0 -.9598 116.7 737.6)"/>
+<use xlink:href="#f" x="252.6" y="621.6"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".6" d="M160.5 125.1a8.4 8.4 0 1 0 16.8 0 8.4 8.4 0 0 0-16.8 0Zm0 0" transform="matrix(.9615 0 0 -.9598 116.7 737.6)"/>
+<use xlink:href="#g" x="276.1" y="621.6"/>
+</svg>

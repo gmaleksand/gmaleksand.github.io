@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="250" height="200" viewBox="0 0 250 200">
-  <path fill="none" stroke="#000" stroke-miterlimit="3.86" stroke-width="1.5" d="M75.61 153.64h170.6"/>
-  <g fill="none" stroke="#000" stroke-width="1.5">
-    <circle cx="137" cy="129" r="25"/>
-    <circle cx="188" cy="129" r="25"/>
-    <circle cx="162.5" cy="85" r="25"/>
-  </g>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".75" d="m137.04 129.87-12.79 12.78"/>
-  <path fill-rule="evenodd" d="m120.3 146.6 2.1-6.34 4.25 4.24Zm0 0"/>
-  <text x="141.53" y="143.25" font-family="Times New Roman" font-size="12" font-style="italic">m</text>
-  <path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".75" d="M104.98 73.93v22.33"/>
-  <path fill-rule="evenodd" d="m104.98 101.85-3-6h6Zm0 0"/>
-  <text x="110.77" y="83.12" font-family="Times New Roman" font-size="12" font-style="italic">g</text>
+<path fill="none" stroke="#000" stroke-miterlimit="3.9" stroke-width="1.5" d="M75.6 153.6h170.6"/>
+<g fill="none" stroke="#000" stroke-width="1.5">
+<circle cx="137" cy="129" r="25"/>
+<circle cx="188" cy="129" r="25"/>
+<circle cx="162.5" cy="85" r="25"/>
+</g>
+<path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".8" d="m137 129.9-12.8 12.7"/>
+<path fill-rule="evenodd" d="m120.3 146.6 2.1-6.3 4.2 4.2Zm0 0"/>
+<text x="141.5" y="143.3" font-family="Times New Roman" font-size="12" font-style="italic">m</text>
+<path fill="none" stroke="#000" stroke-miterlimit="10" stroke-width=".8" d="M105 74v22.3"/>
+<path fill-rule="evenodd" d="m105 101.9-3-6h6Zm0 0"/>
+<text x="110.8" y="83.1" font-family="Times New Roman" font-size="12" font-style="italic">g</text>
 </svg>

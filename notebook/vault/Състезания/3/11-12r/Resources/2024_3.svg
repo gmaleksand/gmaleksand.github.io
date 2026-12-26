@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="169.4" height="113.8" viewBox="378 478 169.4 113.8">
+<defs>
+<path id="f" d="M3.5-8.1 1.8-6.7Q.6-5.2.6-3T2 1l1.5 1 .1-.2C2.6 1.2 2.4.8 2 0q-.4-1.2-.4-3t.5-3q.4-.9 1.5-1.8Zm0 0"/>
+<path id="h" d="M.5 2.1Q1.6 1.3 2 .7 3.4-.8 3.4-3T2-6.9L.5-8H.3A4 4 0 0 1 2-6q.4 1.3.4 3 0 1.8-.5 3Q1.5.9.3 1.8Zm0 0"/>
+<path id="o" d="M3-8.1q-.9 0-1.6.6Q.4-6.3.3-4c0 1.3.4 2.7 1 3.4q.6.8 1.7.8.9 0 1.6-.7 1-1 1.1-3.5 0-3.8-2.7-4m0 .3q1.5 0 1.6 3.9Q4.6-.1 3-.1T1.4-4 3-7.9m0 0"/>
+<path id="e" d="M9.2-7.8H6.8v.2q.8 0 .8.5l-.8 3.5-.2.5Q5.9-.2 4-.3q-1.6 0-1.7-1.4c0-.4.3-1.7 1.2-4.8.3-.9.5-1 1.3-1.1v-.2H1.5v.2q1.1 0 1 .4l-.1.6-.7 2.3q-.5 1.8-.5 2.6c0 1 1.1 2 2.6 2Q6.2.2 7-2.5L8-6c.5-1.5.5-1.6 1.3-1.7Zm0 0"/>
+<path id="g" d="M1-3.7q.2-.8 1-.7h1.7L0 0v.2l.6-.3L2 .4l1.3.6q1-.1 1.2-1 0-.4-.5-.4t-.4.4l.1.4.1.1q0 .2-.3.2-.5.3-1-.6t-1.4-1L4.6-5v-.1H1.2L.8-3.8Zm0 0"/>
+<path id="n" d="m5.6-1.3-.4.3-.6.5-.2-.1L5.5-5v-.3l-.7.1-.2.6q-.1-.7-1-.7C2-5.3.2-3.1.2-1.2Q.2.1 1.4.1c.9 0 1.4-.4 2.4-1.8L3.6-.4q0 .6.4.5c.5 0 .8-.2 1.7-1.3ZM3.7-5q.7 0 .7.7c0 1-.6 2.4-1.4 3.3q-.5.5-1 .5-.8 0-.8-.8c0-.7.5-2 1-2.7Q3-5 3.7-5m0 0"/>
+<path id="i" d="M7.9-8H1.7v.2q1.1 0 1 .5l-.2.8L1-1.1q-.1.9-1 .9V0h6.3L7-2h-.2Q6.1-1 5.4-.8t-2.2.3q-1 0-1-.4l.4-1.8L3-4h1.2q.5 0 .7.2l.1.4v.6h.2L6-5.5h-.2c-.4 1-.6 1.1-1.7 1.1h-1L4-7.2q0-.4.9-.3c2 0 2.3.1 2.3.9v.5h.3Zm0 0"/>
+<path id="m" d="M.7-4.8 1-6.6l.2-1q0-.4.3-.6l.5-.1.3.1.1.3v.3l-.5 1L1-4.8Zm0 0"/>
+<clipPath id="b">
+<path d="M0 0h32v32H0z"/>
+</clipPath>
+<pattern id="d" width="32" height="32" x="0" y="0" patternTransform="matrix(1 0 0 -1 0 800)" patternUnits="userSpaceOnUse" viewBox="0 0 32 32">
+<use xlink:href="#a"/>
+</pattern>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgAQMAAABJtOi3AAAABlBMVEX///8AAABVwtN+AAAAKElEQVQI12NoBgIGdiBg4AMCBhkgYLAAAoYCIGB4AAQMB4GAYYDUAQDSuy/RLNThEQAAAABJRU5ErkJggg==" id="c" width="32" height="32" x="0" y="0"/>
+<g id="a" clip-path="url(#b)">
+<use xlink:href="#c" transform="matrix(1 0 0 -1 0 32)"/>
+</g>
+</defs>
+<path fill="url(#d)" fill-rule="evenodd" d="M394.6 572.6h14v-69.9h-14Zm0 0"/>
+<path d="M408.6 572h129.7q.5 0 .5.6 0 .4-.5.5H408.6l-.5-.5q.1-.5.5-.5m128.7-2.4 6 3-6 3Zm0 0"/>
+<path d="m408.1 572.6.1-84.7q0-.4.5-.5.5.1.5.5v84.7q0 .4-.6.5zm-2.4-83.7 3-6 3 6Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" d="M408.7 523.7h99.4"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M408.4 572.6 495 496"/>
+<use xlink:href="#e" x="381.4" y="494.4"/>
+<use xlink:href="#f" x="390.1" y="494.4"/>
+<use xlink:href="#g" x="394" y="494.4"/>
+<use xlink:href="#h" x="398.7" y="494.4"/>
+<use xlink:href="#i" x="512.8" y="529.4"/>
+<use xlink:href="#m" x="520.9" y="528.7"/>
+<use xlink:href="#g" x="529.3" y="585.1"/>
+<path fill="none" stroke="#000" stroke-dasharray="2.25 3" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="m464 524.8.1 45.8"/>
+<use xlink:href="#n" x="461.5" y="587"/>
+<use xlink:href="#o" x="407.1" y="587"/>
+</svg>

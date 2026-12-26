@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="178.3" height="159.4" viewBox="188 312 178.3 159.4">
+<defs>
+<path id="a" d="M3.7 0v-.2q.6 0 .5-.8v-2.7L2.7-1q0 .8.5.8V0H.4v-.2q.3 0 .5-.2l.1-.7v-3.3q0-.8-.6-.8v-.3h2.8v.3l-.4.1-.1.7v2.6l1.5-2.7-.1-.6-.4-.2v-.2h2.8v.3l-.5.1-.1.6V-1l.1.6.5.2V0Zm0 0"/>
+<path id="b" d="M5.2-8.3Q7-8 7.8-6.9q1 1.2 1 2.8A5 5 0 0 1 8-1.4l-.8 1a3 3 0 0 1-2 .7v3.6h-1V.3Q2.9 0 2.1-.6.6-1.8.6-4l.2-1.5a4 4 0 0 1 1.5-2 4 4 0 0 1 1.9-.8v-4.2h1Zm-1 .6q-.6 0-.9.3-.5.5-.8 1.2t-.3 2T2.6-2t.8 1.4l.8.3Zm1 7.4q.5 0 .8-.3.6-.4.9-1.2l.3-2q0-1.3-.3-2.1T6-7.2q-.3-.3-1-.5Zm0 0"/>
+</defs>
+<use xlink:href="#a" x="181.6" y="455.4"/>
+<path fill="#fff" fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-miterlimit="10" stroke-width=".8" d="m276.9 324.3-58.5 95.1h117Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M196 318.2 312.6 383"/>
+<path d="m220.5 331.3 3.5 2-.5.9-3.5-2Zm3.8-.6 3.7 5.6-6.7-.4Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M252.2 364.6a9 9 0 0 0 14.1-5.8"/>
+<path fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M259.7 359.5q-1.3.1-1.4 1.4a1.4 1.4 0 1 0 1.4-1.4m0 0"/>
+<path fill="#fff" fill-rule="evenodd" d="M273 358h9v-21.7h-9Zm0 0"/>
+<use xlink:href="#b" x="273.1" y="354.3"/>
+<path d="m274.7 362 3.5 2-.5.9-3.5-2Zm3.9-.6 3.7 5.6-6.7-.4Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M312 383.5v80.9"/>
+<path d="M312.6 398.4v4h-1v-4Zm2.5 3-3 6-3-6Zm-2.5 39.7v4h-1v-4Zm2.5 3-3 6-3-6Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M311.4 406.6a9 9 0 0 0-9.7 11.8"/>
+<path fill-rule="evenodd" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M307 412.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9m0 0"/>
+<path fill="none" stroke="#000" stroke-dasharray="2.99658 2.247435" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="m356.9 358-85.7 49.4"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M282.4 333.8a9 9 0 0 1-12.5 2"/>
+</svg>

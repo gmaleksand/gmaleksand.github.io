@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="468.8" height="83.6" viewBox="66 414 468.8 83.6">
+<defs>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAFwAAAAiBAMAAAAg6aPaAAAAGFBMVEUkJCQ1NTVLS0v9/f21tbWOjo5qamrS0tKRyKmwAAACz0lEQVQ4y73US5OiMBAAYILAXAmM8Zo0yFzRFrwyTHSvjODMNaLjXnXcWf/+Nu5LrL3sYTdVFNXdX7pDFRUL/2pZ/4N3r3Tw/bkE1vY6uOHpW4LTsUH0nrdYvQwwHQOiW50QuuDNveGaYboj7hQRwoJEY2HmFDV65QAP2uvzd23jtFE4i4mPlw5OaH+2q2oclyGW+qb7y1nh5Px2yj5TNf5Y4/IcY/66jHD0tcb1F+jzty8K389Q56/EH74CCfU0/bQK5w/vY9qv+vz+Q51ezjxKP61GJDiOP1Sdntsw+3wU6Nxyp+T1fsGiVKthFhcc3SWPjpqN8l0VdNVTnxc8EksWHjQLpnHFT5QInzUbThrD5xTU13zWcbfkYUU8bRR/7TgsmEgbzrP7im+veU4NRyTu2wXjB835msRoWNJezXhJ1egnBwDl7wwIp4BALG1ltA0QVyDcx0AVmhKNggAuK7LWtKpG7kVcJYlbik2l7dZvVDJ2CmHahd0azU0QdG5dW5pWoVmidiZRNKGlI++tJkjAKbxNsrRbqS3TiM7pp+4wvq/tRDYgjFO0rbeUe1+7ySaugtYtFQVMNgHvVnj5cxVVpXY9EisSGxJ3wuxaaJ2i2tsLWzbDqx+dgy1kaQsD8rh3JSQcPM+0bNU6Uu5t5cqVfcWZH3qSD8BwO22Z/5FY/kAY7j5SME2YH/vc6/FI+HzQGu5NSMwEJUDyu3TD/Jx4bd3wGmjCo+TOVDF/7lFiReNSw1lGlVOPT5iP1HR7IJFJbqNN4pHGTSX35gFV5U13fKaGKYlZd0xqePmgnMYho8D0uYVHSk5JzH1+h+Y732a0H30aV/U4JboJOQnsREUJ2vs07wLJXTz0OLg4AYUZyCcEGOCREjlIRBsiXMHdRfzihzUlxnvM3AoxeNliun7AfPhMvKmxWoeUEL/57HJT/bjDUuuPl9r/vFL/Ef8GPE0d5ZydDI8AAAAASUVORK5CYII=" id="g" width="92" height="34" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA7AQMAAAAEvJUvAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYBAAAAKJAAHdfQVIAAAAAElFTkSuQmCC" id="b" width="77" height="59" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA7AQMAAAAEvJUvAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYBAAAAKJAAHdfQVIAAAAAElFTkSuQmCC" id="i" width="77" height="59" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA7AQMAAAAEvJUvAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYBAAAAKJAAHdfQVIAAAAAElFTkSuQmCC" id="d" width="77" height="59" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA7AQMAAAAEvJUvAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYBAAAAKJAAHdfQVIAAAAAElFTkSuQmCC" id="l" width="77" height="59" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA7AQMAAAAEvJUvAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYBAAAAKJAAHdfQVIAAAAAElFTkSuQmCC" id="e" width="77" height="59" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA7AQMAAAAEvJUvAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYBAAAAKJAAHdfQVIAAAAAElFTkSuQmCC" id="o" width="77" height="59" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA8AQMAAAAZuaWXAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYHABAAKUAAGJaaorAAAAAElFTkSuQmCC" id="f" width="77" height="60" x="0" y="0"/>
+<image xlink:href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAE0AAAA8AQMAAAAZuaWXAAAAA1BMVEUAAACnej3aAAAAD0lEQVQoz2NgGAWjYHABAAKUAAGJaaorAAAAAElFTkSuQmCC" id="r" width="77" height="60" x="0" y="0"/>
+<path id="j" d="M5.7-9.2H1.8v.2q1.3.1 1.1.7l-.1.8L1-1.3q0 1.1-1 1V0h7l1-2.5h-.3Q6.9-1.2 6-.9c-.5.2-1 .3-2.3.3Q2.4-.5 2.4-1l.1-.7 1.7-6.2q.3-1 1.5-1Zm0 0"/>
+<path id="p" d="m9.7-1.6-.2.2-.4.4q-.4.6-.6.5t-.2-.3l.1-.6 1-3.5v-.4q0-.8-.8-.9l-.9.3a8 8 0 0 0-2.2 2.7Q6.1-5 6-5.4q0-.8-.7-.8-1.4 0-3.2 3l.8-3-2.3.4v.3h.8l.1.3L.2 0h1c.7-2.2 1-2.7 1.4-3.5q1.3-1.9 2-2 .4 0 .4.4L4-1.3 3.6 0h1c.7-2.2 1-3 1.7-3.9q1-1.5 1.7-1.6.3 0 .3.3v.5l-.9 3.2-.2 1q0 .6.6.6 1 0 2-1.5Zm0 0"/>
+<path id="s" d="M12.3-9.2H9.9l-4.7 7-.8-7H2v.2q1 0 1 .6l-.1.5-.1.5v.1L1-2C.7-.6.5-.3-.2-.2V0h2.7v-.2q-1 0-1-.6l.2-.8 1.6-6L4.2 0h.2l5.3-7.9-1.8 6.6q-.2 1.1-1.4 1V0h3.8v-.2c-1-.1-1-.2-1-.6v-.9l1.8-6.2c.3-.8.3-1 1.2-1Zm0 0"/>
+<path id="m" d="M6.1-7.1h1.4l-.8 3.6-.4 1.2q.4 1.5 1 1.5t.7-1h.3q0 .9-.4 1.5-.3.5-.8.5L6.5 0l-.4-1.4A3 3 0 0 1 3.4.2q-1.2 0-2-1-.7-.9-.7-2.8 0-1.7.8-2.7t2-1q.8 0 1.3.5t.9 1.9Zm-.6 3-.9-2q-.4-.7-1-.7Q2-6.7 2-3.3 2-.1 3.4-.1 4.7-.2 5.3-3Zm0 0"/>
+<mask id="h">
+<g filter="url(#a)">
+<use xlink:href="#b" filter="url(#c)" transform="matrix(.3631 0 0 .364 234.6 478.2)"/>
+</g>
+</mask>
+<mask id="k">
+<g filter="url(#a)">
+<use xlink:href="#d" filter="url(#c)" transform="matrix(.3631 0 0 .364 437.6 446.3)"/>
+</g>
+</mask>
+<mask id="n">
+<g filter="url(#a)">
+<use xlink:href="#e" filter="url(#c)" transform="matrix(.3647 0 0 .364 102.1 420.5)"/>
+</g>
+</mask>
+<mask id="q">
+<g filter="url(#a)">
+<use xlink:href="#f" filter="url(#c)" transform="matrix(.3647 0 0 .36 369.7 415)"/>
+</g>
+</mask>
+<filter id="a" width="100%" height="100%" x="0%" y="0%">
+<feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1 0"/>
+</filter>
+<filter id="c" width="100%" height="100%" x="0%" y="0%">
+<feColorMatrix color-interpolation-filters="sRGB" values="0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0.2126 0.7152 0.0722 0 0"/>
+</filter>
+</defs>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="m73.3 463.6 383.9 1.3m-70.7-.6 140.6-34.1m-94.7 23.4c2.7 0 5 4.6 5 10.3"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M300.2 446.9h5.3m40.2 0h5.3m-97 0h5.4"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".3" d="M354.4 434.9h33.4c1.9 0 3.4 1.4 3.4 3.3v16.7H351v-16.7c0-1.9 1.5-3.3 3.4-3.3Zm-45.5 0h33.4c1.9 0 3.4 1.4 3.4 3.3v16.7h-40.2v-16.7c0-1.9 1.5-3.3 3.4-3.3Zm-46.2 0h33.5c1.8 0 3.3 1.4 3.3 3.3v16.7h-40.1v-16.7c0-1.9 1.5-3.3 3.3-3.3Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M261.4 458.9c0-1.9 1.5-3.3 3.3-3.3a3.3 3.3 0 1 1-3.3 3.3Zm28.7 0a3.3 3.3 0 1 1 6.7 0 3.3 3.3 0 0 1-6.7 0Zm18.8 0c0-1.9 1.5-3.3 3.3-3.3a3.3 3.3 0 1 1-3.3 3.3Zm26.1 0a3.3 3.3 0 1 1 6.7 0 3.3 3.3 0 0 1-6.7 0Zm18.7.7a3.3 3.3 0 1 1 6.7 0 3.3 3.3 0 0 1-6.7 0Zm26.8-.1a3.3 3.3 0 1 1 6.6 0 3.3 3.3 0 0 1-6.6 0Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M163 446.9h5.3m40.2 0h5.3m40.2 0h5.3m-142.5 0h5.4"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".3" d="M217.2 434.9h33.4c1.9 0 3.4 1.4 3.4 3.3v16.7h-40.2v-16.7c0-1.9 1.5-3.3 3.4-3.3Zm-45.5 0H205c1.9 0 3.4 1.4 3.4 3.3v16.7h-40.1v-16.7c0-1.9 1.5-3.3 3.3-3.3Zm-46.2 0H159c1.8 0 3.3 1.4 3.3 3.3v16.7h-40.1v-16.7c0-1.9 1.5-3.3 3.3-3.3Zm0 0"/>
+<path fill="none" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M124.2 458.9c0-1.9 1.5-3.3 3.3-3.3a3.3 3.3 0 1 1-3.3 3.3Zm28.8 0a3.3 3.3 0 1 1 6.6 0 3.3 3.3 0 0 1-6.6 0Zm18.7 0c0-1.9 1.5-3.3 3.3-3.3a3.3 3.3 0 1 1-3.3 3.3Zm26.1 0a3.3 3.3 0 1 1 6.7 0 3.3 3.3 0 0 1-6.7 0Zm18.7.7a3.3 3.3 0 0 1 6.7 0 3.3 3.3 0 0 1-6.7 0Zm26.8-.1a3.3 3.3 0 1 1 6.6 0 3.3 3.3 0 0 1-6.6 0Zm0 0"/>
+<use xlink:href="#g" transform="matrix(.431 0 0 .4341 74.7 440.2)"/>
+<path fill-rule="evenodd" stroke="#000" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="2" d="M112.8 454.8h3.6v-15.3h-3.6ZM72 463h3.5v-28.2H72Zm0 0"/>
+<g mask="url(#h)">
+<use xlink:href="#i" transform="matrix(.3631 0 0 .364 234.6 478.2)"/>
+</g>
+<use xlink:href="#j" x="241.8" y="491.1"/>
+<g mask="url(#k)">
+<use xlink:href="#l" transform="matrix(.3631 0 0 .364 437.6 446.3)"/>
+</g>
+<use xlink:href="#m" x="444.9" y="461"/>
+<g mask="url(#n)">
+<use xlink:href="#o" transform="matrix(.3647 0 0 .364 102.1 420.5)"/>
+</g>
+<use xlink:href="#p" x="109.3" y="433.4"/>
+<g mask="url(#q)">
+<use xlink:href="#r" transform="matrix(.3647 0 0 .36 369.7 415)"/>
+</g>
+<use xlink:href="#s" x="377" y="427.9"/>
+<path fill="none" stroke="#000" stroke-dasharray="3 2.25" stroke-linejoin="round" stroke-miterlimit="10" stroke-width=".8" d="M391.2 447.8v43.5m-273.7-44.2v43.5"/>
+<path d="M117.6 474.6h273.6v.8H117.6Zm5.8 4.2-6.6-3.8 6.6-3.8q.3-.1.5.1.1.3-.1.5l-6 3.5v-.6l6 3.5q.2.1 0 .5 0 .3-.4.1m262-7.6 6.5 3.8-6.5 3.8q-.3.1-.5-.1v-.5l6-3.5v.6l-6-3.5v-.5q.1-.3.5-.1m0 0"/>
+</svg>

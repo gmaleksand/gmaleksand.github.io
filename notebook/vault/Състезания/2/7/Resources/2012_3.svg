@@ -1,61 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="76.1" height="124.7" viewBox="239.2 407.5 76.1 124.7">
-  <defs>
-    <clipPath id="a">
-      <path d="M121.83 135.64h351.81v210.7H121.83Z" clip-rule="evenodd"/>
-    </clipPath>
-    <clipPath id="b">
-      <path d="M275.18 459.25h8.52v13.08h-8.52Z"/>
-    </clipPath>
-    <clipPath id="d">
-      <path d="M275.18 413.54h8.52v13.07h-8.52Z"/>
-    </clipPath>
-    <path id="c" d="M.46.22H.2L.16.12.14.06.15.03.22.02V0H0v.02q.04 0 .05.02.03.02.06.1l.23.54h.02L.6.13.65.04Q.67.02.7.02V0H.45v.02L.5.03l.02.03L.5.13zM.44.26l-.1.27L.21.26z"/>
-    <path id="e" d="M.71.66V.64Q.67.64.66.62.63.6.6.55L.38-.01H.36L.11.56.1.6.06.63 0 .64v.02h.27V.64L.22.63.21.6.23.52.4.13l.15.39Q.58.57.58.6L.56.62Q.55.64.51.64v.02z"/>
-  </defs>
-  <path fill="#fff" fill-rule="evenodd" d="M249.38 514.45h60.83v-94.91h-60.83Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M249.38 514.45h60.95v-94.91h-60.95Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M279.38 526.45h3.96V504h-3.96Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M279.38 510v11.05m3.84-17.76.12 23.88"/>
-  <path fill="#fff" fill-rule="evenodd" d="M244.22 504.73h9v-33.48h-9Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M244.34 504.85h9v-33.6h-9Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M244.7 461.17h9V427.7h-9Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M244.7 461.17h9v-33.6h-9Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M248.9 466.7h60.84"/>
-  <path fill="#fff" fill-rule="evenodd" d="M278.78 459.13a7.02 7.02 0 1 0 0 14.04 6.96 6.96 0 0 0 6.96-6.96 7 7 0 0 0-6.96-7.08"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M278.78 459.13a7.02 7.02 0 1 0 0 14.04 6.96 6.96 0 0 0 6.96-6.96 7 7 0 0 0-6.96-7.08"/>
-  <g clip-path="url(#b)">
-    <use xlink:href="#c" data-text="A" transform="matrix(11.64 0 0 -11.679 275.18 469.7)"/>
-  </g>
-  <path fill="#fff" fill-rule="evenodd" d="M279.74 412.46a6.96 6.96 0 0 0-6.96 6.96 7.07 7.07 0 0 0 6.96 7.07 7.1 7.1 0 0 0 7.08-7.07 7 7 0 0 0-7.08-6.96"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M279.74 412.46a6.96 6.96 0 0 0-6.96 6.96 7.07 7.07 0 0 0 6.96 7.07 7.1 7.1 0 0 0 7.08-7.07 7 7 0 0 0-7.08-6.96"/>
-  <g clip-path="url(#d)">
-    <use xlink:href="#e" data-text="V" transform="matrix(11.64 0 0 -11.679 275.18 423.98)"/>
-  </g>
-  <path fill="#fff" fill-rule="evenodd" d="M351.37 504.25h118.31V427.1h-118.3Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M351.37 504.25h118.31V427.1h-118.3Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M381.37 516.25h3.96v-22.32h-3.96Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="m381.37 499.8.12 11.05m3.84-17.88v24"/>
-  <path fill="#fff" fill-rule="evenodd" d="M387.37 431.05h33.48v-9h-33.48Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M387.37 431.05h33.48v-9h-33.48Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M464.04 496.69h9V463.2h-9Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M464.04 496.69h9v-33.6h-9Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M350.77 453.5c-3.84 0-6.96 3.23-6.96 7.07s3.12 6.96 6.96 6.96c3.96 0 7.08-3.12 7.08-6.96s-3.12-7.08-7.08-7.08"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M350.77 453.5c-3.84 0-6.96 3.23-6.96 7.07s3.12 6.96 6.96 6.96c3.96 0 7.08-3.12 7.08-6.96s-3.12-7.08-7.08-7.08"/>
-  <path fill="#fff" fill-rule="evenodd" d="M419.05 516.25H423v-22.32h-3.96Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="m418.93 499.8.12 11.05m3.84-17.88v24m-19.68-13.2h-.48v-46.8h66.47"/>
-  <path fill="#fff" fill-rule="evenodd" d="M427.08 463.7h13.68v-12.85h-13.68Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="m426.48 456.97 14.28-6.12"/>
-  <path fill="#fff" fill-rule="evenodd" d="M132.03 514.45h60.95v-94.91h-60.95Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M132.03 514.45h60.95v-94.91h-60.95Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M162.15 526.33h3.84V504h-3.84Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="m162.03 510 .12 11.05m3.84-17.88v23.88"/>
-  <path fill="#fff" fill-rule="evenodd" d="M126.99 504.73h9v-33.48h-9Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M126.99 504.73h9v-33.48h-9Z"/>
-  <path fill="#fff" fill-rule="evenodd" d="M127.35 461.05h9.12v-33.48h-9.12Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M127.35 461.05h9v-33.48h-9Z"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M131.55 466.7h60.96"/>
-  <path fill="#fff" fill-rule="evenodd" d="M159.87 412.34a7 7 0 0 0-6.96 7.08 6.96 6.96 0 0 0 6.96 6.95 7.02 7.02 0 1 0 0-14.04"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M159.87 412.34a7 7 0 0 0-6.96 7.08 6.96 6.96 0 0 0 6.96 6.95 7.02 7.02 0 1 0 0-14.04"/>
-  <path fill="#fff" fill-rule="evenodd" d="M161.43 459.61a7.07 7.07 0 0 0-7.08 6.96 7.17 7.17 0 0 0 7.08 7.08 7.07 7.07 0 0 0 6.96-7.08 6.96 6.96 0 0 0-6.96-6.96"/>
-  <path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M161.43 459.61a7.07 7.07 0 0 0-7.08 6.96 7.17 7.17 0 0 0 7.08 7.08 7.07 7.07 0 0 0 6.96-7.08 6.96 6.96 0 0 0-6.96-6.96"/>
+<defs>
+<path id="a" d="M.46.22H.2L.16.12.14.06.15.03.22.02V0H0v.02q.04 0 .05.02.03.02.06.1l.23.54h.02L.6.13.65.04Q.67.02.7.02V0H.45v.02L.5.03l.02.03L.5.13zM.44.26l-.1.27L.21.26z"/>
+<path id="b" d="M.71.66V.64Q.67.64.66.62L.6.55.38-.01H.36L.11.56.1.6.06.63 0 .64v.02h.27V.64L.22.63.21.6.23.52.4.13l.15.39Q.58.57.58.6L.56.62Q.55.64.51.64v.02z"/>
+</defs>
+<path fill="#fff" fill-rule="evenodd" d="M249.38 514.45h60.83v-94.91h-60.83Z"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M249.38 514.45h60.95v-94.91h-60.95Z"/>
+<path fill="#fff" fill-rule="evenodd" d="M279.38 526.45h3.96V504h-3.96Z"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M279.38 510v11.05m3.84-17.76.12 23.88"/>
+<path fill="#fff" fill-rule="evenodd" d="M244.22 504.73h9v-33.48h-9Z"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M244.34 504.85h9v-33.6h-9Z"/>
+<path fill="#fff" fill-rule="evenodd" d="M244.7 461.17h9V427.7h-9Z"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-miterlimit="8" stroke-width=".73" d="M244.7 461.17h9v-33.6h-9Z"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M248.9 466.7h60.84"/>
+<path fill="#fff" fill-rule="evenodd" d="M278.78 459.13a7.02 7.02 0 1 0 0 14.04 6.96 6.96 0 0 0 6.96-6.96 7 7 0 0 0-6.96-7.08"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M278.78 459.13a7.02 7.02 0 1 0 0 14.04 6.96 6.96 0 0 0 6.96-6.96 7 7 0 0 0-6.96-7.08"/>
+<use xlink:href="#a" data-text="A" transform="matrix(11.64 0 0 -11.679 275.18 469.7)"/>
+<path fill="#fff" fill-rule="evenodd" d="M279.74 412.46a6.96 6.96 0 0 0-6.96 6.96 7.07 7.07 0 0 0 6.96 7.07 7.1 7.1 0 0 0 7.08-7.07 7 7 0 0 0-7.08-6.96"/>
+<path fill="none" stroke="#000" stroke-linecap="round" stroke-linejoin="round" stroke-width=".73" d="M279.74 412.46a6.96 6.96 0 0 0-6.96 6.96 7.07 7.07 0 0 0 6.96 7.07 7.1 7.1 0 0 0 7.08-7.07 7 7 0 0 0-7.08-6.96"/>
+<use xlink:href="#b" data-text="V" transform="matrix(11.64 0 0 -11.679 275.18 423.98)"/>
 </svg>
